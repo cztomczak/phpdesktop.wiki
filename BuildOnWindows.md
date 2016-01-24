@@ -43,7 +43,7 @@ Build cefclient and libcef\_dll\_wrapper projects:
 
 Copy CEF binaries and libraries to phpdesktop:
   1. Go to cef\_binary/out/Release/ directory
-  1. Copy lib/libcef\_dll\_wrapper.lib file to phpdesktop-chrome/Release/ directory
+  1. Copy lib/libcef\_dll\_wrapper.lib file to phpdesktop-chrome/lib/Release/ directory
   1. Copy all files from cef\_binary/out/Release/ to phpdesktop-chrome/Release/ directory
   1. You can delete these files from phpdesktop-chrome/Release/ directory:
     1. Delete obj/ directory as this is a relic after compiling

@@ -1,1 +1,1 @@
-Welcome to the phpdesktop wiki!
+See the list of wiki pages in the sidebar to the right.

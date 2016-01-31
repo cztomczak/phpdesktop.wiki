@@ -1,4 +1,4 @@
-These are the settings that can be found in the "chrome" section in the "settings.json" file (see also the [Settings](../../wiki/Settings) wiki page).
+These are the settings that can be found in the "chrome" section in the "settings.json" file. See also the [Settings](../../wiki/Settings) wiki page.
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->

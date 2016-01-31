@@ -1,14 +1,29 @@
-# Chrome settings
-
 These are the settings that can be found in the "chrome" section in the "settings.json" file (see also the [Settings](../../wiki/Settings) wiki page).
 
-## cache_path
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [cache_path](#cache_path)
+- [command_line_switches](#command_line_switches)
+- [context_menu](#context_menu)
+- [devtools_F12](#devtools_f12)
+- [external_drag](#external_drag)
+- [external_navigation](#external_navigation)
+- [log_file](#log_file)
+- [log_severity](#log_severity)
+- [reload_page_F5](#reload_page_f5)
+- [remote_debugging_port](#remote_debugging_port)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+### cache_path
 
 Default value: "webcache"
 
 The directory where cache data will be stored on disk. If set to empty string, an in-memory cache will be used and your cookies and other data (like HTML5 databases) will not persist across app launch sessions. Chrome flushes cache data to disk every 30 seconds or so.
 
-## command_line_switches
+### command_line_switches
 
 Default value: {}
 
@@ -39,7 +54,7 @@ Example switches:
 
 These switches can also be set from command line when launching the phpdesktop executable, for example "phpdesktop-chrome.exe --enable-media-stream". This can be useful to quickly test some of the switches without being forced to edit the settings.json file. Also when combined with the ability to [pass CGI environment variables as command line arguments](CommandLineArguments) you are capable of creating multiple phpdesktop browser windows with a mix of different settings to fulfill your application specific needs.
 
-## context_menu
+### context_menu
 
 Default value: {}
 
@@ -51,13 +66,13 @@ The mouse context menu is configurable using the following options:
  * open_in_external_browser - whether to show the "Open page in external browser" and "Open frame in external browser" options.
  * devtools - whether to show the "Show Developer Tools" option. See also the "devtools_F12" option. You have to set the "remote_debugging_port" option for the developer tools to be available.
 
-## devtools_F12
+### devtools_F12
 
 Default value: true
 
 Developer tools will open when pressing the F12 key. See also the ["context_menu"]["devtools"] option. You have to set the "remote_debugging_port" option for the developer tools to be available.
 
-## external_drag
+### external_drag
 
 Default value: true
 
@@ -67,31 +82,31 @@ There are methods for detecting what type of element is dragged into the window,
 
 BUG NOTICE: This also controls internal drag and drop events on websites, see [Issue #97](../issues/97).
 
-## external_navigation
+### external_navigation
 
 Default value: true
 
 Whether to allow navigation to exernal websites inside PHP Desktop browser. When set to false external links will be opened in OS default browser. This behavior applies in general to external navigation, so this gets fired not only when clicking a link, but also when doing a redirect (whether it is initiated from php or from javascript using the window.location object).
 
-## log_file
+### log_file
 
 Default value: "debug.log"
 
 The directory and file name to use for the debug log. If empty, the default name of "debug.log" will be used and the file will be written to the application directory.
 
-## log_severity
+### log_severity
 
 Default value: "default"
 
 The log severity. Only messages of this severity level or higher will be logged. Also configurable using the "log-severity" command-line switch with a value of "verbose", "info", "warning", "error", "error-report" or "disable". The default is "info".
 
-## reload_page_F5
+### reload_page_F5
 
 Default value: true
 
 Reloading page with cache ignored will be available under the F5 key. See also the ["context_menu"]["reload_page"] option.
 
-## remote_debugging_port
+### remote_debugging_port
 
 Default value: 0
 

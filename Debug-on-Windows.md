@@ -18,7 +18,7 @@ If this is a crash that happens in PHPDesktop reated code then you should build 
 
 ## Crash in CEF/Chrome related code ##
 
-If crash happens in CEF/Chrome related code then it should be reported to the [CEF Issue Tracker](https://code.google.com/p/chromiumembedded/issues/list). Here are guidelines for what the report should contain:
+If crash happens in CEF/Chrome related code then it should be reported to the [CEF Issue Tracker](https://bitbucket.org/chromiumembedded/cef/issues). Here are guidelines for what the report should contain:
   * Problem must be reproducible in cefclient.exe application, which is a sample browser included with CEF binaries. The easiest way to obtain it is to download "`TestApp`" binaries from [cefbuilds.com](http://cefbuilds.com). Problem must be reproducible using the latest CEF branch or trunk.
   * Include a minimal example or step by step instructions to reproduce problem.
   * If it is not easy to reproduce problem when for example crash happens only on some computers, or when it is not possible to provide an example, because code or data are private and cannot be shared, then the alternative is to obtain CEF stack trace for the crash. See the next section "How to get CEF stack trace".
@@ -35,4 +35,4 @@ If crash happens in CEF/Chrome related code, for example in the renderer process
     1. In menu select Debug -> Attach to Process
     1. Find the process using process identifier (ID column), select it and click "Attach".
   1. Debugging was started. Now wait for the process to crash and when it happens you should see stack trace in the [call stack window](http://stackoverflow.com/questions/945193/how-do-i-find-the-stack-trace-in-visual-studio).
-  1. Now that we have stack trace for the crash, an issue may be submitted to the [CEF Issue Tracker](https://code.google.com/p/chromiumembedded/issues/list).
+  1. Now that we have stack trace for the crash, an issue may be submitted to the [CEF Issue Tracker](https://bitbucket.org/chromiumembedded/cef/issues).

@@ -166,7 +166,7 @@ One solution to the unicode problem would be to create an [NTFS symbolink link](
 mklink /D C:\sites C:\gonzález\sites
 ```
 
-You can read more about unicode issues and solutions in the [Deployment issues](#Deployment_issues.md) section further down on this page.
+You can read more about unicode issues and solutions in the [Deployment issues](#deployment-issues) section further down on this page.
 
 ## Black/White application screen ##
 

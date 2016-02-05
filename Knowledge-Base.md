@@ -158,7 +158,7 @@ That error may occur when launching PHP CGI process fails. This will for example
 
 ## Error when application is placed in a path that contains unicode characters ##
 
-PHP doesn't support unicode paths, this may change in the next PHP 6 release, but until that it's a problem that can't be easily resolved. When PHP Desktop is launched from a location that contains unicode characters it will display an [error message about the unicode problem](https://code.google.com/p/phpdesktop/issues/detail?id=74#c2).
+PHP doesn't support unicode paths, this may change in the next PHP 6 release, but until that it's a problem that can't be easily resolved. When PHP Desktop is launched from a location that contains unicode characters it will display an [error message about the unicode problem](../issues/74).
 
 One solution to the unicode problem would be to create an [NTFS symbolink link](http://en.wikipedia.org/wiki/NTFS_symbolic_link) pointing to the application directory and launch application using that symbolic link. However this will work only on NTFS partitions, it won't work on FAT/FAT32 partitions (application installer may detect that and act appropriately). If you don't have mklink.exe on your system you can [download it from here](http://technet.microsoft.com/en-us/library/cc753194(WS.10).aspx). Example usage:
 

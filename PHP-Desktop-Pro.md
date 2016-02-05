@@ -37,14 +37,6 @@ If there is a feature that isn't listed here, but would prompt you to pay for th
   * Latest version of Mongoose web server commercial edition [[link](http://cesanta.com/libmongoose.shtml)]
   * Many other features found in the tracker [[link](https://code.google.com/p/phpdesktop/issues/list)]
 
-
-<a href='Hidden comment: 
-==When can I expect a PHP Desktop Pro release?==
-
-A Pro edition will appear when there is sufficient interest in a paid version from  the community, that would make such a project profitable.
-'></a>
-
-
 ## For discussion ##
 
   * Should Internet Explorer version be abandonded in favor of better support for Chrome version? A poll should include question on what version of PHP Desktop user is currently using (Chrome or MSIE). If ratio is something like 90% to 10% then we probably shouldn't invest much time into further development of IE version.

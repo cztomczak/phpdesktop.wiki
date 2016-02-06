@@ -24,8 +24,8 @@ Please ask questions and report problems on the Forum. Do not ask questions in t
 ### MSIE pages
 
 * [MSIE settings](MSIE-settings)
-* [Download MSIE](Download-MSIE)
 * [MSIE engine](MSIE-engine)
+* [Download MSIE](Download-MSIE)
 * [Changelog MSIE](Changelog-MSIE)
 
 ### Build / Debug

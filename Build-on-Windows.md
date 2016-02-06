@@ -1,15 +1,13 @@
-# Build instructions for Windows #
-
 This page provides step by step instructions on how to build PHP Desktop Chrome from sources.
 
-## Preliminary notes ##
+## Preliminary notes
 
 Requirements:
   * Visual Studio 2010 or Visual C++ 2010 Express Edition which is free. Download [VS2010Express1.iso](http://go.microsoft.com/?linkid=9709969) and [SP1](https://www.microsoft.com/en-us/download/details.aspx?displaylang=en&id=23691). You may use newer versions up to VS2013, but .vcxproj/.sln files are available only for VS2010.
 
 In case of any trobules see also Issue 64 which explains some of possible issues.
 
-## Download PHP Desktop sources ##
+## Download PHP Desktop sources
 
 Clone the repository first.
 
@@ -19,7 +17,7 @@ As of this writing PHP Desktop Chrome has two branches:
 
 You can apply further instructions to any of these branches.
 
-## Download CEF sources / prebuilt binaries ##
+## Download CEF sources / prebuilt binaries
 
 If you would like to use CEF prebuilt binaries then go to [www.cefbuilds.com](http://cefbuilds.com/). You have to download CEF for the same branch and revision that phpdesktop uses. See phpdesktop-chrome/cef/README.txt or appropriate. Look for CEF version in that file. In our case for phpdesktop-chrome/ branch it is 3.1650.1562 as of writing. For cef2171 branch it is 3.2171.1902 as of writing.
   * Go to [www.cefbuilds.com](http://cefbuilds.com/)
@@ -28,32 +26,32 @@ If you would like to use CEF prebuilt binaries then go to [www.cefbuilds.com](ht
 
 If you would like to build CEF from sources then see  [CEF Branches and building](https://bitbucket.org/chromiumembedded/cef/wiki/BranchesAndBuilding) (external) wiki page. Recently Chromium has migrated from SVN to GIT and now building older branches (branch 1650 with CEF 3.1650.1562) from sources is not officially supported.
 
-## Build cefclient and copy CEF files to phpdesktop ##
+## Build cefclient and copy CEF files to phpdesktop
 
-The CEF binaries downloaded from cefbuilds.com after extracting have "cef\_binary\_3.2171.1902\_windows32" directory. From now on we will refer to this directory as cef\_binary/.
+The CEF binaries downloaded from cefbuilds.com after extracting have "cef_binary_3.2171.1902_windows32" directory. From now on we will refer to this directory as cef_binary/.
 
-Build cefclient and libcef\_dll\_wrapper projects:
-  1. Go to cef\_binary/ directory
-  1. Edit file cefclient/cefclient\_win.cpp and change CEF\_ENABLE\_SANDBOX macro value to 0 (building with sandbox enabled is supported only for VS2013)
+Build cefclient and libcef_dll_wrapper projects:
+  1. Go to cef_binary/ directory
+  1. Edit file cefclient/cefclient_win.cpp and change CEF_ENABLE_SANDBOX macro value to 0 (building with sandbox enabled is supported only for VS2013)
   1. Open cefclient2010.sln in Visual Studio
   1. Change configuration to either Debug or Release. In this tutorial we choose Release, so all later instructions apply to this configuration. If you would like to build using Debug configuration, then just repeat the same steps but for Debug/ folder instead of Release/ folder.
-  1. Build cefclient (a sample browser) and libcef\_dll\_wrapper (C++ library) projects. This will generate files in out/ directory.
-  1. Go to cef\_binary/out/Release/ directory.
+  1. Build cefclient (a sample browser) and libcef_dll_wrapper (C++ library) projects. This will generate files in out/ directory.
+  1. Go to cef_binary/out/Release/ directory.
   1. Run cefclient.exe sample browser and see if all works fine
 
 Copy CEF binaries and libraries to phpdesktop:
-  1. Go to cef\_binary/out/Release/ directory
-  1. Copy lib/libcef\_dll\_wrapper.lib file to phpdesktop-chrome/lib/Release/ directory
-  1. Copy all files from cef\_binary/out/Release/ to phpdesktop-chrome/Release/ directory
+  1. Go to cef_binary/out/Release/ directory
+  1. Copy lib/libcef_dll_wrapper.lib file to phpdesktop-chrome/lib/Release/ directory
+  1. Copy all files from cef_binary/out/Release/ to phpdesktop-chrome/Release/ directory
   1. You can delete these files from phpdesktop-chrome/Release/ directory:
     1. Delete obj/ directory as this is a relic after compiling
     1. Delete lib/ directory which was already copied to a proper location
     1. Delete cefclient.exe/cefclient.pdb as this is a sample browser not needed by phpdesktop
-  1. Go to cef\_binary/Release/ directory and copy libcef.lib to phpdesktop-chrome/lib/Release/ directory
+  1. Go to cef_binary/Release/ directory and copy libcef.lib to phpdesktop-chrome/lib/Release/ directory
 
-If you're building with version of CEF different from README.txt (eg. upgrading to a newer CEF) then also replace contents of phpdesktop-chrome/cef/include/ directory with cef\_binary/include/ directory. Also overwrite phpdesktop-chrome/cef/README.txt file with cef\_binary/README.txt.
+If you're building with version of CEF different from README.txt (eg. upgrading to a newer CEF) then also replace contents of phpdesktop-chrome/cef/include/ directory with cef_binary/include/ directory. Also overwrite phpdesktop-chrome/cef/README.txt file with cef_binary/README.txt.
 
-## Download PHP binaries ##
+## Download PHP binaries
 
 Go to http://windows.php.net/download/ and:
   * For PHP 5.4 download "VC9 x86 Non Thread Safe" zip file
@@ -61,13 +59,13 @@ Go to http://windows.php.net/download/ and:
 
 Extract it and put binaries in phpdesktop-chrome/php/ directory.
 
-If you want to support Windows XP download PHP 5.4 binaries and additionally move all DLL extensions from php/ext/ directory to the root php/ directory. See Issue 34 for why it needs to be done so. You will also have to create/modify php.ini and set extension\_dir option:
+If you want to support Windows XP download PHP 5.4 binaries and additionally move all DLL extensions from php/ext/ directory to the root php/ directory. See Issue 34 for why it needs to be done so. You will also have to create/modify php.ini and set extension_dir option:
 
 ```
 extension_dir=./
 ```
 
-## Build phpdesktop-chrome project ##
+## Build phpdesktop-chrome project
 
   1. Go to phpdesktop-chrome/ directory
   1. Open phpdesktop-chrome.sln file in Visual Studio

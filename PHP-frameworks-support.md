@@ -1,20 +1,9 @@
-Project will move to github. Find this wiki page at the new address: https://github.com/cztomczak/phpdesktop/wiki/PhpFrameworksSupport
-
-
----
-
-
-# PHP frameworks support #
-
 This page discusses the most popular PHP frameworks and how to configure them for use with PHP Desktop. Most of the instructions provided here deal with configuring routing (pretty urls) and sqlite database. For administration of sqlite database you can use a tool like [phpLiteAdmin](https://code.google.com/p/phpliteadmin/) or [SQLite Browser](https://github.com/sqlitebrowser/sqlitebrowser).
 
-Table of contents:
-
-
 
 ---
 
-## CakePHP ##
+## CakePHP
 
 PHPDesktop was tested and works fine with CakePHP 2.5.6.
 
@@ -29,7 +18,7 @@ PHPDesktop was tested and works fine with CakePHP 2.5.6.
 ```
 Configure::write('App.baseUrl', env('SCRIPT_NAME'));
 ```
-  1. Edit "phpdesktop-chrome/settings.json" and set web server "www\_directory" and "404\_handler" options:
+  1. Edit "phpdesktop-chrome/settings.json" and set web server "www_directory" and "404_handler" options:
 ```
 "web_server": {
     ...
@@ -56,7 +45,7 @@ class DATABASE_CONFIG {
 
 ---
 
-## CodeIgniter ##
+## CodeIgniter
 
 PHPDesktop was tested and works fine with CodeIgniter 2.1.4. The latest stable version as of writing is 2.2.0, but PDO database driver is [broken in that release](https://github.com/bcit-ci/CodeIgniter/issues/3095) (SELECT queries always return 0 rows). You can download CodeIgniter 2.1.4 from [here](https://ellislab.com/codeigniter/user-guide/installation/downloads.html). You may alternatively use CodeIgniter 3.0-dev (3.0 is not yet stable as of this writing) which has a native "sqlite3" driver that you may use instead of PDO.
 
@@ -83,7 +72,7 @@ $db['default']['dbdriver'] = 'pdo';
 
 ---
 
-## Laravel ##
+## Laravel
 
 PHPDesktop was tested and works fine with Laravel 4.2.11.
 
@@ -93,7 +82,7 @@ PHPDesktop was tested and works fine with Laravel 4.2.11.
     * www/bootstrap/
     * www/public/
     * www/vendor/
-  1. Edit "phpdesktop-chrome/settings.json" and set web server "www\_directory" and "404\_handler" options:
+  1. Edit "phpdesktop-chrome/settings.json" and set web server "www_directory" and "404_handler" options:
 ```
 "web_server": {
     ...
@@ -115,7 +104,7 @@ array(
 
 ---
 
-## Symfony ##
+## Symfony
 
 PHPDesktop was tested and works fine with Symfony 2.6.0.
 
@@ -129,7 +118,7 @@ php.exe -r "readfile('http://symfony.com/installer');" > symfony.phar
 php.exe symfony.phar new myproject
 ```
   1. Copy "myproject/" directory to "phpdesktop-chrome/www/" directory (so that there is "phpdesktop-chrome/www/myproject/")
-  1. Note that using "myproject/web/app.php" was causing issues during testing ("Oops! An Error Occurred The server returned a “404 Not Found”). Using "myproject/web/app\_dev.php" on the other hand works just fine. If you can find the cause of this, please let us know on the [Forum](http://groups.google.com/group/phpdesktop).
+  1. Note that using "myproject/web/app.php" was causing issues during testing ("Oops! An Error Occurred The server returned a “404 Not Found”). Using "myproject/web/app_dev.php" on the other hand works just fine. If you can find the cause of this, please let us know on the [Forum](http://groups.google.com/group/phpdesktop).
   1. Create "phpdesktop-chrome/www/index.php" file with the following contents:
 ```
 <?php
@@ -158,7 +147,7 @@ database_path: "%kernel.root_dir%/sqlite/mydatabase.sqlite"
 
 ---
 
-## Yii ##
+## Yii
 
 PHPDesktop was tested and works fine with Yii 1.1.15.
 
@@ -177,7 +166,7 @@ PHPDesktop was tested and works fine with Yii 1.1.15.
     'showScriptName'=>false,
     ...
 ```
-  1. Edit "phpdesktop-chrome/settings.json" file and set web server "www\_directory" and "404\_handler" options:
+  1. Edit "phpdesktop-chrome/settings.json" file and set web server "www_directory" and "404_handler" options:
 ```
 "web_server": {
     "www_directory": "www/demos/blog",
@@ -191,7 +180,7 @@ PHPDesktop was tested and works fine with Yii 1.1.15.
 
 ---
 
-## Zend Framework ##
+## Zend Framework
 
 PHPDesktop was tested and works fine with Zend Framework 2.3.3.
 
@@ -207,7 +196,7 @@ php.exe composer.phar create-project --repository-url="http://packages.zendframe
     * www/module/
     * www/public/
     * www/vendor/
-  1. Edit file "phpdesktop-chrome/settings.json" and set web server "www\_directory" and "404\_handler" options:
+  1. Edit file "phpdesktop-chrome/settings.json" and set web server "www_directory" and "404_handler" options:
 ```
 "web_server": {
     ...

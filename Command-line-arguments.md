@@ -1,36 +1,30 @@
-Project will move to github. Find this wiki page at the new address: https://github.com/cztomczak/phpdesktop/wiki/CommandLineArguments
-
-
----
-
-
-# Command line arguments #
-
 This page describes command line arguments that can be passed to phpdesktop executable.
 
-## Chrome switches ##
+## Chrome switches
 
-You can pass many of Chrome command line switches to phpdesktop-chrome.exe, see:<br>
-<a href='http://peter.sh/experiments/chromium-command-line-switches/'>http://peter.sh/experiments/chromium-command-line-switches/</a>
+You can pass many of Chrome command line switches to phpdesktop-chrome.exe, see:
+http://peter.sh/experiments/chromium-command-line-switches/
 
-See also "command_line_switches" option on the ChromeSettings wiki page.<br>
-<br>
-<h2>--cgi-environment</h2>
+See also "command_line_switches" option on the [Chrome settings](Chrome-settings) wiki page.
 
-Wth this argument you can pass custom environment variables to PHP. These variables will be appended to the <code>$_ENV</code> array. See example:<br>
-<pre><code>phpdesktop-chrome.exe --cgi-environment="SOME=1,ABC=2"<br>
-</code></pre>
+## --cgi-environment
 
-Now if you do <code>print_r($_ENV)</code> in a php script you should see:<br>
-<pre><code>Array<br>
-(<br>
-    [SERVER_NAME] =&gt; 127.0.0.1<br>
-    ..<br>
-    [SOME] =&gt; 1<br>
-    [ABC] =&gt; 2<br>
-)<br>
-</code></pre>
+Wth this argument you can pass custom environment variables to PHP. These variables will be appended to the `$_ENV` array. See example:
+```
+phpdesktop-chrome.exe --cgi-environment="SOME=1,ABC=2"
+```
 
-You can overwrite arbitrary environment variables like <code>SERVER_NAME</code> or any other.<br>
-<br>
+Now if you do `print_r($_ENV)` in a php script you should see:
+```
+Array
+(
+    [SERVER_NAME] => 127.0.0.1
+    ..
+    [SOME] => 1
+    [ABC] => 2
+)
+```
+
+You can overwrite arbitrary environment variables like `SERVER_NAME` or any other.
+
 What is this feature needed for? For example, you can launch an another phpdesktop app window from an existing app, and pass custom parameters so that you can differentiate both app launches. You can mix it with passing of Chrome switches to achieve various functionality.

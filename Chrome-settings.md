@@ -30,7 +30,7 @@ Default value: {}
 There are many settings that can be customized through Chrome command line switches. These switches can only be set programmatically in the settings.json file, by passing a dictionary of switches, with switch name as a key. The switch name should not contain the "-" or "--" prefix, otherwise it will be ignored. Switch value may be an empty string, if the switch doesn't require a value. These switches are set only for the main browser process.
 
 See the peter.sh website for an assembled list of all Chrome switches:
-<a href='http://peter.sh/experiments/chromium-command-line-switches/'>http://peter.sh/experiments/chromium-command-line-switches/</a>
+http://peter.sh/experiments/chromium-command-line-switches/
 
 See also CEF switches in the [cef_switches.cc](https://bitbucket.org/chromiumembedded/cef/src/master/libcef/common/cef_switches.cc) file.
 
@@ -52,7 +52,7 @@ Example switches:
  * {"proxy-server": "socks5://127.0.0.1:8888"} - To set custom proxy. See also [Proxy Resolution](https://bitbucket.org/chromiumembedded/cef/wiki/GeneralUsage.md#markdown-header-proxy-resolution) in upstream CEF.
  * {"no-proxy-server": ""} - By default Chromium uses the IE proxy settings (set in Internet Explorer options). To disable use of that proxy set the "no-proxy-server" Chromium switch. See also [Proxy Resolution](https://bitbucket.org/chromiumembedded/cef/wiki/GeneralUsage.md#markdown-header-proxy-resolution) in upstream CEF.
 
-These switches can also be set from command line when launching the phpdesktop executable, for example "phpdesktop-chrome.exe --enable-media-stream". This can be useful to quickly test some of the switches without being forced to edit the settings.json file. Also when combined with the ability to [pass CGI environment variables as command line arguments](CommandLineArguments) you are capable of creating multiple phpdesktop browser windows with a mix of different settings to fulfill your application specific needs.
+These switches can also be set from command line when launching the phpdesktop executable, for example "phpdesktop-chrome.exe --enable-media-stream". This can be useful to quickly test some of the switches without being forced to edit the settings.json file. Also when combined with the ability to [pass CGI environment variables as command line arguments](Command-line-arguments) you are capable of creating multiple phpdesktop browser windows with a mix of different settings to fulfill your application specific needs.
 
 ### context_menu
 

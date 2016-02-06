@@ -1,22 +1,14 @@
-Project will move to github. Find this wiki page at the new address: https://github.com/cztomczak/phpdesktop/wiki/PhpDesktopPro
-
-
----
-
-
-# PHP Desktop Pro #
-
 This wiki page discusses plans for PHP Desktop Pro - a commercial version of PHP Desktop that may appear in the future.
 
-## Preface ##
+## Preface
 
 There is a demand for many new features in PHP Desktop, but up to this day it is still a single person development effort. Dedication of lots of time is required to make PHP Desktop greater than it is today. This can't be done by one person, at least not in his free time. Currently the only way to support PHP Desktop is through [donations](https://code.google.com/p/phpdesktop/wiki/Donations), but that way of supporting is definitely not working. Donations are rare and are less than 0.01% of development costs up to this day, despite a great interest manifested by tens of thousands of downloads. A commercial Pro version might get things better, hence this idea.
 
-## Everything included in the box ##
+## Everything included in the box
 
 The idea is to have a complete solution for all the most common issues when creating and deploying desktop application. So that user can do everything without leaving PHP Desktop Pro application. No need to install/know how to use third party tools, while still leaving an option to do so for more advanced users. At least a basic support should be included for things like: a) php source protection b) license key anti-piracy mechanism c) creation of app installer d) auto-updater.
 
-## Features ##
+## Features
 
 If there is a feature that isn't listed here, but would prompt you to pay for the Pro version, please let us know on the [Forum](http://groups.google.com/group/phpdesktop).
 
@@ -37,7 +29,7 @@ If there is a feature that isn't listed here, but would prompt you to pay for th
   * Latest version of Mongoose web server commercial edition [[link](http://cesanta.com/libmongoose.shtml)]
   * Many other features found in the tracker [[link](https://code.google.com/p/phpdesktop/issues/list)]
 
-## For discussion ##
+## For discussion
 
   * Should Internet Explorer version be abandonded in favor of better support for Chrome version? A poll should include question on what version of PHP Desktop user is currently using (Chrome or MSIE). If ratio is something like 90% to 10% then we probably shouldn't invest much time into further development of IE version.
   * What would be the best way to set priority for features to be implemented first? Initially creating a poll for all PHP Desktop users might be a good idea. Later on we could enable a special voting for users who bought Pro version.

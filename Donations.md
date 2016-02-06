@@ -1,11 +1,3 @@
-Project will move to github. Find this wiki page at the new address: https://github.com/cztomczak/phpdesktop/wiki/Donations
-
-
----
-
-
-# Donations #
-
 To support the PHP Desktop project please click the Paypal Donate button:
 
 [![Donate](https://raw.githubusercontent.com/cztomczak/phpdesktop/master/var/donate.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=JQSTPDRRM8AQ8)

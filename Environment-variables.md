@@ -1,30 +1,23 @@
-Project will move to github. Find this wiki page at the new address: https://github.com/cztomczak/phpdesktop/wiki/EnvironmentVariables
-
-
----
-
-
-# Environment variables #
-
 This page discusses environment variables exposed to PHP scripts.
 
-## PHPDESKTOP`_` env variables ##
+### PHPDESKTOP_ env variables
 
 These environment variables are exposed to PHP scripts and accessible using `$_ENV`/`$_SERVER` global variables.
 
-  * PHPDESKTOP\_VERSION - example value "31.3". This value is taken from the version info embedded in the phpdesktop executable.
-  * PHPDESKTOP\_DIRECTORY - not yet available. See [Issue 125](https://code.google.com/p/phpdesktop/issues/detail?id=125).
+  * PHPDESKTOP_VERSION - example value "31.3". This value is taken from the version info embedded in the phpdesktop executable.
+  * PHPDESKTOP_DIRECTORY - not yet available. See [Issue #125](../issues/125).
 
-## Mongoose web server env variables ##
+### Mongoose web server environment variables
 
 These are Mongoose related env variables:
 
 ```html
 
 [SERVER_SOFTWARE] => Mongoose/3.9c
-[SERVER_PORT] => 56920```
+[SERVER_PORT] => 56920
+```
 
-## Example dump of `$_ENV` ##
+### Example dump of $_ENV
 
 List of env variables generated using PHPDesktop Chrome 31.8:
 
@@ -88,4 +81,5 @@ List of env variables generated using PHPDesktop Chrome 31.8:
 [TMP] => C:\Users\ctomczak\AppData\Local\Temp\
 [TEMP] => C:\Users\ctomczak\AppData\Local\Temp\
 [TMPDIR] => C:\Users\ctomczak\AppData\Local\Temp\
-[PHPDESKTOP_VERSION] => 31.8```
+[PHPDESKTOP_VERSION] => 31.8
+```

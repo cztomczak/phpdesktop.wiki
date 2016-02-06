@@ -1,21 +1,13 @@
-Project will move to github. Find this wiki page at the new address: https://github.com/cztomczak/phpdesktop/wiki/MSIEengine
-
-
----
-
-
-# MSIE engine #
-
 Information on the Internet Explorer (MSIE) engine embedded in
 PHP Desktop.
 
-## Version ##
+## Version
 
 The minimum version of Internet Explorer installed on end-user's
 machine must be at least 6.0 SP2 (released on August 25, 2004).
 It might work with older versions, but it was not tested.
 
-## Context menu ##
+## Context menu
 
 Internet Explorer context menu has been disabled, but you are
 still able to Copy and Paste by using keyboard shortcuts
@@ -23,7 +15,7 @@ still able to Copy and Paste by using keyboard shortcuts
 operations by adding javascript code, take a look at example
 code here: http://stackoverflow.com/a/200194/623622
 
-## Restrictions on running scripts ##
+## Restrictions on running scripts
 
 There are no restrictions when running scripts (javascript,
 wscript, vbscript, java, activex) inside your application's
@@ -38,7 +30,7 @@ security zones in Internet Explorer settings. Your application
 scripts will always work. This approach might be revised if
 there is a demand to control these settings.
 
-## Keyboard shortcuts ##
+## Keyboard shortcuts
 
 Many of Internet Explorer keyboard shortcuts have been
 disabled: F5 (refresh), Backspace (back in history) and
@@ -47,14 +39,14 @@ native application and not a browser. Only one shortcut
 is remaining: Ctrl+F (find on a page), as it might be
 useful.
 
-## Window size & position ##
+## Window size & position
 
 If you need to manipulate window's positon or size you
 have two functions available: window.resizeTo and
 window.moveTo. Other methods like window.resizeBy and
 window.moveBy have not yet been implemented.
 
-## How to use a newer version of IE engine ##
+## How to use a newer version of IE engine
 
 The default version of IE engine embedded is IE 7.0. Even if you have IE 11 installed on Windows 7, then still the embedded version will be IE 7. To force it to be IE 10 for example you have to add the registry keys below. These registry keys could be added by your application's installer.
 
@@ -69,11 +61,10 @@ See these articles for reference:
   * https://support.askia.com/hc/en-us/articles/200011472-Change-the-version-of-Internet-Explorer-in-askiadesign-s-web-test-mode
   * http://blogs.msdn.com/b/ie/archive/2009/03/10/more-ie8-extensibility-improvements.aspx
 
-When [Issue 150](https://code.google.com/p/phpdesktop/issues/detail?id=150) gets fixed there will be an option in settings.json to set IE version more easily.
+When [Issue #150](../issues/150) gets fixed there will be an option in settings.json to set IE version more easily.
 
-<br><br><br><br><br>
-<br><br><br><br><br>
-<br><br><br><br><br>
-<br><br><br><br><br>
-<br><br><br><br><br>
-<br><br><br><br><br>
+
+
+
+
+

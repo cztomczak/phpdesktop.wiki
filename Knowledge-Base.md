@@ -158,7 +158,7 @@ To see if some feature/bug is working/fixed in newer CEF (Chromium Embedded Fram
 
 ## Url rewriting support
 
-Basic support for url rewrites is supported since PHP Desktop Chrome 31.8 / MSIE 1.14. This allows application to use pretty urls. See the [Settings](Settings) wiki page.
+Basic support for url rewrites is supported since PHP Desktop Chrome 31.8 / MSIE 1.14. This allows application to use pretty urls. See the [404_handler](Settings#404_handler) option in settings.json.
 
 
 ## Problem running Drupal app due to REQUEST_URI env variable not containing QUERY_STRING

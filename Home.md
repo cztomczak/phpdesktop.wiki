@@ -1,3 +1,40 @@
-See the list of wiki pages in the sidebar to the right ------------------------>
+### Help
 
-But these are not all wiki pages available. The rest of the wiki pages imported from Google Code is still in the "wiki" branch: https://github.com/cztomczak/phpdesktop/tree/wiki . They need to be put in here and links need to be fixed while doing that.
+Please ask questions and report problems on the Forum. Do not ask questions in the Issue Tracker. It is best to discuss issue first on the Forum before creating an issue in the tracker.
+
+* [Knowledge Base](Knowledge-Base)
+* [PHP Desktop Forum](https://groups.google.com/group/phpdesktop)
+
+### General
+
+* [Settings](Settings)
+* [PHP frameworks support](PHP-frameworks-support)
+* [Source code protection](Source-code-protection)
+* [Using SQLite](Using-SQLite)
+* [Environment variables](Environment-variables)
+* [Command line arguments](Command-line-arguments)
+
+### Chrome pages
+
+* [Chrome settings](Chrome-settings)
+* [Javascript API](Javascript-API)
+* [Download Chrome](Download-Chrome)
+* [Changelog Chrome](Changelog-Chrome)
+
+### MSIE pages
+
+* [MSIE settings](MSIE-settings)
+* [Download MSIE](Download-MSIE)
+* [MSIE engine](MSIE-engine)
+* [Changelog MSIE](Changelog-MSIE)
+
+### Build / Debug
+
+* [Build on Windows](Build-on-Windows)
+* [Debug on Windows](Debug-on-Windows)
+
+### Other pages
+
+* [Embedding other scripting languages](Embedding-other-scripting-languages)
+* [PHP Desktop Pro](PHP-Desktop-Pro)
+* [Donations](Donations)

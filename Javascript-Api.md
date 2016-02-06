@@ -27,6 +27,10 @@ To go into fullscreen mode or exit fullscreen mode.
 
 Whether in fullscreen mode.
 
+
+---
+
+
 ## Other functions
 
 **window.close()**

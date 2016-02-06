@@ -76,8 +76,8 @@ The minified binary contains only minimum set of files required. There is no uni
 
 You can load custom php extensions, thus you can use many of the available php encoders such as:
   * Open source
-    * [BLENC encoder](Source-code-protection) - a PECL extension. Supports latest PHP versions.
-    * [Source code protection](Source-code-protection) - a PECL extension. Provides good protection by compiling PHP to bytecode. Unfortunately supports only PHP 5.3 or lower.
+    * [BLENC encoder](Source-code-protection#blenc-encoder) - a PECL extension. Supports latest PHP versions.
+    * [bcompiler](Source-code-protection#bcompiler) - a PECL extension. Provides good protection by compiling PHP to bytecode. Unfortunately supports only PHP 5.3 or lower.
   * Free
     * [PHTML Encoder](http://www.rssoftlab.com/phpenc.php) - standard version is free. Supports PHP 5.4 and 5.3. Extension is available only for Thread Safe version of PHP. PHP Desktop bundles Non Thread Safe version of PHP by default, so it is required to update PHP binaries.
     * [PHP Protect](http://www.phpprotect.info/) - only obfuscates source code

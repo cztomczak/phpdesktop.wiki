@@ -1,4 +1,17 @@
-## Introduction
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Preface](#preface)
+- [bcompiler](#bcompiler)
+- [BLENC encoder](#blenc-encoder)
+  - [Limitations](#limitations)
+  - [Step by step tutorial](#step-by-step-tutorial)
+- [Other links](#other-links)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+## Preface
 
 This wiki page discusses open source solutions for php source code protection.
 
@@ -31,7 +44,7 @@ Links:
 ## BLENC encoder
 
 From PHP documentation:
-> 
+>
 > BLENC is a PECL extension that permits to protect PHP source scripts with Blowfish Encryption. BLENC hooks into the Zend Engine, allowing for transparent execution of PHP scripts previously encoded with BLENC. It is not designed for complete security (it is still possible to disassemble the script into opcode/bytecode using a package such as XDebug), however it does keep people out of your code and make reverse engineering difficult.<br>
 
 To increase security it is recommended to compile BLENC extension from sources with your unique encryption key embedded in a DLL. Your source code will be more difficult to decrypt.
@@ -78,7 +91,7 @@ $source_code = file_get_contents("blenc_myscript.php");
 // openings/closings.
 $source_code = preg_replace('#^<'.'\?php\s+#', '', $source_code);
 $source_code = preg_replace('#\s+\?'.'>\s*$#', '', $source_code);
-if (preg_match('#<'.'\?#', $source_code) 
+if (preg_match('#<'.'\?#', $source_code)
         || preg_match('#\?'.'>#', $source_code)) {
     print("Script to be encoded can only contain PHP code.");
     print(" Only a single php opening tag at the beginning of file");

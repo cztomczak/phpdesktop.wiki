@@ -1,3 +1,17 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Preface](#preface)
+- [Perl Desktop](#perl-desktop)
+- [Python Desktop](#python-desktop)
+- [Ruby Desktop](#ruby-desktop)
+- [Alternative download site](#alternative-download-site)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+## Preface
+
 It is possible to embed other scripting languages like [Perl](http://www.perl.org/), [Python](http://www.python.org/) or [Ruby](http://www.ruby-lang.org/en/) (any [CGI](http://en.wikipedia.org/wiki/Common_Gateway_Interface) capable) using PHP Desktop infrastructure. You can develop native desktop applications in these languages the same way you do it with PHP.
 
 These examples do not necessarily come with the latest version of PHP Desktop. But you can upgrade it to the latest version by downloading the latest PHP Desktop binaries and by overwriting the executable file. For example rename "phpdesktop-chrome.exe" to "ruby-desktop-chrome.exe" and overwrite the old one. You also need to overwrite all the other binary files (`*.dll` `*.pak` and possibly others).

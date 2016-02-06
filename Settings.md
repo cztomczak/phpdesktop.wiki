@@ -1,4 +1,49 @@
-This page describes settings that can be found in the "settings.json" file.
+This page describes options that can be found in the "settings.json" file.
+
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [application](#application)
+  - [single_instance_guid](#single_instance_guid)
+  - [dpi_aware](#dpi_aware)
+- [debugging](#debugging)
+  - [show_console](#show_console)
+  - [subprocess_show_console](#subprocess_show_console)
+  - [log_level](#log_level)
+  - [log_file](#log_file)
+- [main_window](#main_window)
+  - [title](#title)
+  - [icon](#icon)
+  - [default_size](#default_size)
+  - [minimum_size](#minimum_size)
+  - [maximum_size](#maximum_size)
+  - [disable_maximize_button](#disable_maximize_button)
+  - [center_on_screen](#center_on_screen)
+  - [start_maximized](#start_maximized)
+  - [start_fullscreen](#start_fullscreen)
+  - [always_on_top](#always_on_top)
+  - [minimize_to_tray](#minimize_to_tray)
+  - [minimize_to_tray_message](#minimize_to_tray_message)
+  - [save_position](#save_position)
+- [popup_window](#popup_window)
+  - [icon](#icon-1)
+  - [fixed_title](#fixed_title)
+  - [center_relative_to_parent](#center_relative_to_parent)
+  - [default_size](#default_size-1)
+- [web_server](#web_server)
+  - [listen_on](#listen_on)
+  - [www_directory](#www_directory)
+  - [index_files](#index_files)
+  - [cgi_interpreter](#cgi_interpreter)
+  - [cgi_extensions](#cgi_extensions)
+  - [cgi_temp_dir](#cgi_temp_dir)
+  - [404_handler](#404_handler)
+  - [hide_files](#hide_files)
+- [msie](#msie)
+- [chrome](#chrome)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## application
 

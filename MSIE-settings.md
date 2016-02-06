@@ -1,9 +1,29 @@
 This are the settings for the "msie" section found in "settings.json"
-file (see [Settings](Settings) wiki page).
+file (see the [Settings](Settings) wiki page). These options are available only in the MSIE engine.
 
-## msie
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-These options are available only in MSIE engine.
+- [error_page](#error_page)
+- [smooth_scroll](#smooth_scroll)
+- [enable_f5_refresh](#enable_f5_refresh)
+- [show_context_menu](#show_context_menu)
+- [disable_script_debugger](#disable_script_debugger)
+- [hide_dialog_boxes](#hide_dialog_boxes)
+- [silent_operations](#silent_operations)
+- [use_themes](#use_themes)
+- [autocomplete_forms](#autocomplete_forms)
+- [windowed_select_control](#windowed_select_control)
+- [disable_scrollbars](#disable_scrollbars)
+- [flat_scrollbars](#flat_scrollbars)
+- [utf8_url_encoding](#utf8_url_encoding)
+- [dpi_aware](#dpi_aware)
+- [registry_settings_path](#registry_settings_path)
+- [registry_settings](#registry_settings)
+- [features_per_process](#features_per_process)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ### error_page
 Default value: "error_page.html"
@@ -23,12 +43,12 @@ value will be provideed, see `INET_E_*` constants at the link above.
 If an empty string is set, a default Internet Explorer error
 message will be displayed.
 
-## smooth_scroll
+### smooth_scroll
 Default value: false
 
 Whether smooth scrolling should be enabled.
 
-## enable_f5_refresh
+### enable_f5_refresh
 Default value: false
 
 Enable F5 key to refresh the page.

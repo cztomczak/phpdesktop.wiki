@@ -1,7 +1,17 @@
 This page discusses the most popular PHP frameworks and how to configure them for use with PHP Desktop. Most of the instructions provided here deal with configuring routing (pretty urls) and sqlite database. For administration of sqlite database you can use a tool like [phpLiteAdmin](https://code.google.com/p/phpliteadmin/) or [SQLite Browser](https://github.com/sqlitebrowser/sqlitebrowser).
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
----
+- [CakePHP](#cakephp)
+- [CodeIgniter](#codeigniter)
+- [Laravel](#laravel)
+- [Symfony](#symfony)
+- [Yii](#yii)
+- [Zend Framework](#zend-framework)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## CakePHP
 
@@ -31,7 +41,7 @@ Configure::write('App.baseUrl', env('SCRIPT_NAME'));
   1. Create "www/sqlite/" directory. The path to sqlite database file will be "www/sqlite/mydatabase.sqlite".
   1. Edit "www/app/Config/database.php" and set:
 ```
-class DATABASE_CONFIG { 
+class DATABASE_CONFIG {
     public $default = array(
             'datasource' => 'Database/Sqlite',
             'persistent' => false,

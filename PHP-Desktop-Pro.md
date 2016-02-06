@@ -1,5 +1,16 @@
 This wiki page discusses plans for PHP Desktop Pro - a commercial version of PHP Desktop that may appear in the future.
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Preface](#preface)
+- [Everything included in the box](#everything-included-in-the-box)
+- [Features](#features)
+- [For discussion](#for-discussion)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## Preface
 
 There is a demand for many new features in PHP Desktop, but up to this day it is still a single person development effort. Dedication of lots of time is required to make PHP Desktop greater than it is today. This can't be done by one person, at least not in his free time. Currently the only way to support PHP Desktop is through [donations](https://code.google.com/p/phpdesktop/wiki/Donations), but that way of supporting is definitely not working. Donations are rare and are less than 0.01% of development costs up to this day, despite a great interest manifested by tens of thousands of downloads. A commercial Pro version might get things better, hence this idea.

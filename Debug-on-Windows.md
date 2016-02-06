@@ -1,5 +1,16 @@
 This page provides instructions on how to debug application in case of a crash.
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Application logs](#application-logs)
+- [Crash in PHPDesktop related code](#crash-in-phpdesktop-related-code)
+- [Crash in CEF/Chrome related code](#crash-in-cefchrome-related-code)
+- [How to get CEF stack trace](#how-to-get-cef-stack-trace)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## Application logs
 
 First and easiest thing to do is to check debug.log file which contains application logs, including CEF logs. You may change "log_severity" option to "verbose" to have more detailed logs, see the [Chrome settings](Chrome-settings) wiki page.

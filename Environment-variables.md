@@ -1,5 +1,15 @@
 This page discusses environment variables exposed to PHP scripts.
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [PHPDESKTOP_ env variables](#phpdesktop_-env-variables)
+- [Mongoose web server environment variables](#mongoose-web-server-environment-variables)
+- [Example dump of $_ENV](#example-dump-of-_env)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ### PHPDESKTOP_ env variables
 
 These environment variables are exposed to PHP scripts and accessible using `$_ENV`/`$_SERVER` global variables.

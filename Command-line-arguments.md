@@ -1,5 +1,14 @@
 This page describes command line arguments that can be passed to phpdesktop executable.
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Chrome switches](#chrome-switches)
+- [--cgi-environment](#--cgi-environment)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## Chrome switches
 
 You can pass many of Chrome command line switches to phpdesktop-chrome.exe, see:

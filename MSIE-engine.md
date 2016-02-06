@@ -1,6 +1,19 @@
 Information on the Internet Explorer (MSIE) engine embedded in
 PHP Desktop.
 
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Version](#version)
+- [Context menu](#context-menu)
+- [Restrictions on running scripts](#restrictions-on-running-scripts)
+- [Keyboard shortcuts](#keyboard-shortcuts)
+- [Window size & position](#window-size-&-position)
+- [How to use a newer version of IE engine](#how-to-use-a-newer-version-of-ie-engine)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## Version
 
 The minimum version of Internet Explorer installed on end-user's
@@ -62,9 +75,3 @@ See these articles for reference:
   * http://blogs.msdn.com/b/ie/archive/2009/03/10/more-ie8-extensibility-improvements.aspx
 
 When [Issue #150](../issues/150) gets fixed there will be an option in settings.json to set IE version more easily.
-
-
-
-
-
-

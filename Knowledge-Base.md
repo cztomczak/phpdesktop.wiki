@@ -1,3 +1,47 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Hello World!](#hello-world)
+- [How does PHP Desktop work?](#how-does-php-desktop-work)
+- [Which browser engine to choose?](#which-browser-engine-to-choose)
+- [Should I use PHP 5.4 or newer?](#should-i-use-php-54-or-newer)
+- [PHP interpreter & extensions](#php-interpreter-&-extensions)
+- [How do I protect PHP sources in "www" directory?](#how-do-i-protect-php-sources-in-www-directory)
+- [Settings](#settings)
+- [Application name](#application-name)
+- [Application details](#application-details)
+- [Application installer](#application-installer)
+- [How to use SQLite?](#how-to-use-sqlite)
+- [Can I use MySQL?](#can-i-use-mysql)
+- [Can I use PHP Desktop in a commercial closed sourced project?](#can-i-use-php-desktop-in-a-commercial-closed-sourced-project)
+- [Feature X works in Google Chrome, but doesn't work in PHP Desktop Chrome](#feature-x-works-in-google-chrome-but-doesnt-work-in-php-desktop-chrome)
+- [Url rewriting support](#url-rewriting-support)
+- [Problem running Drupal app due to REQUEST_URI env variable not containing QUERY_STRING](#problem-running-drupal-app-due-to-request_uri-env-variable-not-containing-query_string)
+- [Problem running PHP script](#problem-running-php-script)
+- [Error 500: Internal Server Error. CGI program sent malformed or too big (>16384 bytes) HTTP headers](#error-500-internal-server-error-cgi-program-sent-malformed-or-too-big-16384-bytes-http-headers)
+- [Error 500: Internal Server Error. Cannot spawn CGI process [C:\Documents and Settings\...\www\index.php]: No such device or address](#error-500-internal-server-error-cannot-spawn-cgi-process-c%5Cdocuments-and-settings%5C%5Cwww%5Cindexphp-no-such-device-or-address)
+- [Error when application is placed in a path that contains unicode characters](#error-when-application-is-placed-in-a-path-that-contains-unicode-characters)
+- [Black/White application screen](#blackwhite-application-screen)
+- [How can I access files outside "www" directory?](#how-can-i-access-files-outside-www-directory)
+- [mail() function doesn't work](#mail-function-doesnt-work)
+- [Flash works in Google Chrome, but not in PHP Desktop](#flash-works-in-google-chrome-but-not-in-php-desktop)
+- [Can the www/ directory be encrypted and embedded in the exe file?](#can-the-www-directory-be-encrypted-and-embedded-in-the-exe-file)
+- [How can I make phpdesktop binaries smaller?](#how-can-i-make-phpdesktop-binaries-smaller)
+- [How do I read/write to Windows Registry?](#how-do-i-readwrite-to-windows-registry)
+- [How to call functions from a DLL file?](#how-to-call-functions-from-a-dll-file)
+- [How to get a unique computer identifier?](#how-to-get-a-unique-computer-identifier)
+- [How to capture Audio and Video in HTML5?](#how-to-capture-audio-and-video-in-html5)
+- [HTML5 Persistent Storage doesn't work (local storage, indexed DB, web sql)](#html5-persistent-storage-doesnt-work-local-storage-indexed-db-web-sql)
+- [Audio and video support in PHP Desktop Chrome](#audio-and-video-support-in-php-desktop-chrome)
+- [How to prevent users from browsing app outside the phpdesktop executable?](#how-to-prevent-users-from-browsing-app-outside-the-phpdesktop-executable)
+- [What are the disadvantages of using PHP Desktop over Java or C++?](#what-are-the-disadvantages-of-using-php-desktop-over-java-or-c)
+- [Deployment issues](#deployment-issues)
+- [Problems with cache](#problems-with-cache)
+- [What are other projects similar to PHP Desktop?](#what-are-other-projects-similar-to-php-desktop)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ## Hello World!
 
   1. Download the phpdesktop zip file and extract it

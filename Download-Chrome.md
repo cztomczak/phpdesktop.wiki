@@ -1,6 +1,13 @@
-Binaries on this page were built by following the instructions on the [Build on Windows](Build-on-Windows) wiki page.
+Binaries on this page were built by following the instructions on the [Build on Windows](Build-on-Windows) wiki page. For a list of changes in this release see the [Changelog Chrome](Changelog-Chrome) wiki page.
 
-For a list of changes in this release see the [Changelog Chrome](Changelog-Chrome) wiki page.
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Stable releases](#stable-releases)
+- [Release Candidates](#release-candidates)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## Stable releases
 

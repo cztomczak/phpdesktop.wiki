@@ -1,4 +1,17 @@
-## Introduction
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Preface](#preface)
+- [Connecting to a database file](#connecting-to-a-database-file)
+- [Fetching data](#fetching-data)
+- [Executing INSERT or UPDATE queries](#executing-insert-or-update-queries)
+- [Last INSERT id](#last-insert-id)
+- [PDO is more than just SQLite](#pdo-is-more-than-just-sqlite)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+## Preface
 
 To administrate sqlite database use a tool like [phpLiteAdmin](https://code.google.com/p/phpliteadmin/) or [SQLite Browser](https://github.com/sqlitebrowser/sqlitebrowser).
 
@@ -6,7 +19,7 @@ Examples on this page use a set of helper functions for interacting with the PDO
 
 ```
 
-include "./pdo.php"; 
+include "./pdo.php";
 ```
 
 `pdo_sqlite` extension needs to be enabled (it is by default).
@@ -26,32 +39,32 @@ All functions accept an optional parameters array as a second argument to a func
 ```php
 
 $fruits = PDO_FetchAll("SELECT * FROM fruits WHERE calories < :calories", array("calories"=>500));
-// $fruits = array(array("name"=>"apple", "calories"=>150), array("name"=>"banana", "calories"=>400)); 
+// $fruits = array(array("name"=>"apple", "calories"=>150), array("name"=>"banana", "calories"=>400));
 ```
 
 ```php
 
 $calories = PDO_FetchOne("SELECT calories FROM fruits WHERE name = :name", array("name"=>"apple"));
-// $calories = 150; 
+// $calories = 150;
 ```
 
 ```php
 
 $apple = PDO_FetchRow("SELECT * FROM fruits WHERE name = :name", array("name"=>"apple"));
-// $apple = array("name"=>"apple", "calories"=>150); 
+// $apple = array("name"=>"apple", "calories"=>150);
 ```
 
 ```php
 
 $fruits = PDO_FetchAssoc("SELECT name, calories FROM fruits");
-// $fruits = array("apple"=>150, "banana"=>"400"); 
+// $fruits = array("apple"=>150, "banana"=>"400");
 ```
 
 ## Executing INSERT or UPDATE queries
 
 ```php
 
-PDO_Execute("INSERT INTO fruits (name, calories) VALUES (:name, :calories)", array("name"=>"apple", "calories"=>150)); 
+PDO_Execute("INSERT INTO fruits (name, calories) VALUES (:name, :calories)", array("name"=>"apple", "calories"=>150));
 ```
 
 ```php

@@ -39,7 +39,7 @@ Verion 31.5 released on January 26, 2014.
 
 Version 31.4 released on January 25, 2014.
   * Added ability to download files. New option "enable_downloads" added to the settings.json file. Added the download.php example. ([Issue #65](../issues/65))
-  * Exposed PHP Desktop API to javascript, see the [Javascript Api](Javascript-Api) wiki page. Added the javascript-api.php example. Exposed the ToggleFullscreen() and GetVersion() methods ([Issue #38](../issues/38), [Issue #66](../issues/66)).
+  * Exposed PHP Desktop API to javascript, see the [Javascript API](Javascript-API) wiki page. Added the javascript-api.php example. Exposed the ToggleFullscreen() and GetVersion() methods ([Issue #38](../issues/38), [Issue #66](../issues/66)).
   * Fixed issues with web server port conflicts. When web server listening port is set to 0 in settings.json, OS will assign a random free port. Multiple instances of phpdesktop applications may now be running simultenously without problems ([Issue #9](../issues/9)).
   * Fixed long path causing error when spawning CGI process ([Issue #63](../issues/63))
   * Fixed mongoose webserver issues when unicode characters are in path

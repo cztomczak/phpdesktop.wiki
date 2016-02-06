@@ -85,4 +85,5 @@ PDO interface can be used with various database engines, for example to connect 
 
 ```php
 
-PDO_Connect('mysql:host=localhost;dbname=testdb;charset=UTF-8', 'username','password');```
+PDO_Connect('mysql:host=localhost;dbname=testdb;charset=UTF-8', 'username','password');
+```

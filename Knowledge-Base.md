@@ -7,7 +7,7 @@
 - [Which browser engine to choose?](#which-browser-engine-to-choose)
 - [Should I use PHP 5.4 or newer?](#should-i-use-php-54-or-newer)
 - [PHP interpreter & extensions](#php-interpreter-&-extensions)
-- [How do I protect PHP sources in "www" directory?](#how-do-i-protect-php-sources-in-www-directory)
+- [How do I protect PHP sources in the "www" directory?](#how-do-i-protect-php-sources-in-the-www-directory)
 - [Settings](#settings)
 - [Application name](#application-name)
 - [Application details](#application-details)
@@ -23,7 +23,7 @@
 - [Error 500: Internal Server Error. Cannot spawn CGI process [C:\Documents and Settings\...\www\index.php]: No such device or address](#error-500-internal-server-error-cannot-spawn-cgi-process-c%5Cdocuments-and-settings%5C%5Cwww%5Cindexphp-no-such-device-or-address)
 - [Error when application is placed in a path that contains unicode characters](#error-when-application-is-placed-in-a-path-that-contains-unicode-characters)
 - [Black/White application screen](#blackwhite-application-screen)
-- [How can I access files outside "www" directory?](#how-can-i-access-files-outside-www-directory)
+- [How can I access files outside the "www" directory?](#how-can-i-access-files-outside-the-www-directory)
 - [mail() function doesn't work](#mail-function-doesnt-work)
 - [Flash works in Google Chrome, but not in PHP Desktop](#flash-works-in-google-chrome-but-not-in-php-desktop)
 - [Can the www/ directory be encrypted and embedded in the exe file?](#can-the-www-directory-be-encrypted-and-embedded-in-the-exe-file)
@@ -72,7 +72,7 @@ If you would like to update the php version, just overwrite files in the "php/" 
 The minified binary contains only minimum set of files required. There is no unicode support as "icudt" dlls were removed. Minified binaries come with the following extensions: `curl`, `gd2`, `mysql`, `mysqli`, `pdo_pgsql`, `pdo_sqlite`, `pgsql`, `sqlite3`.
 
 
-## How do I protect PHP sources in "www" directory?
+## How do I protect PHP sources in the "www" directory?
 
 You can load custom php extensions, thus you can use many of the available php encoders such as:
   * Open source
@@ -218,7 +218,7 @@ If you get a black or white screen in PHP Desktop Chrome then this may be caused
 },
 ```
 
-## How can I access files outside "www" directory?
+## How can I access files outside the "www" directory?
 
 PHP Desktop does not put restrictions on what files a php script can access in OS. The default php.ini shipped does not have "open_basedir" option set that would limit file access.
 
@@ -307,7 +307,7 @@ You can query many other hardware information:
 
 ```
 win32_computersystemproduct: name, uuid, vendor, version
-win32_processor: uniqueid, processorid, name, manufacturer, maxclockspeed 
+win32_processor: uniqueid, processorid, name, manufacturer, maxclockspeed
 win32_bios: manufacturer, smbiosbiosversion, identificationcode, serialnumber, releasedate, version
 win32_diskdrive: model, manufacturer, signature, totalheads
 win32_baseboard: model, manufacturer, name, serialnumber
@@ -392,7 +392,7 @@ You can check for user agent string which will be usually very specific. For exa
 
 You may also overwrite that user agent string with your own by setting the "user-agent" switch through the command_line_switches option, see the [Chrome settings](Chrome-settings) wiki page.
 
-You may also check through javascript for the "phpdesktop" object. This object will be available only in phpdesktop embedded browser, see the [Javascript Api](Javascript-Api) wiki page.
+You may also check through javascript for the "phpdesktop" object. This object will be available only in phpdesktop embedded browser, see the [Javascript API](Javascript-API) wiki page.
 
 
 ## What are the disadvantages of using PHP Desktop over Java or C++?

@@ -48,7 +48,8 @@ This page describes options that can be found in the "settings.json" file.
 ## application
 
 ### single_instance_guid
-Default value: ""
+Default value: ""
+
 Set this to non-empty string to disallow multiple instances
 of your application. This string should be unique. It is
 recommended to use a
@@ -72,7 +73,8 @@ When dpi aware is set to true, besides enlarging text size, the window size (spe
 ## debugging
 
 ### show_console
-Default value: false
+Default value: false
+
 Whether to show command-line console with debug output. This is almost the same output that is written to the log file with the exception that messages from the subprocesses (Renderer, GPU) are not visible in the main console window.
 
 ### subprocess_show_console
@@ -106,7 +108,8 @@ application is started, it won't write messages to the log file.
 ## main_window
 
 ### title
-Default value: "PHP Desktop MSIE"
+Default value: "PHP Desktop MSIE"
+
 Main window title. If set to empty executable's name will
 be used instead.
 
@@ -181,7 +184,7 @@ Default value: false
 Whether to minimize to system tray - taskbar icon will be hidden.
 
 ### minimize_to_tray_message
-Default value: ""
+Default value: "Minimized to tray"
 
 Message that will be displayed in a Balloon Notification after being minimized.
 
@@ -195,7 +198,8 @@ Not yet implemented. Whether to save window size & position and restore it on ne
 ## popup_window
 
 ### icon
-Default value: ""
+Default value: ""
+
 You can set a different icon for popup windows. If set to empty,
 main window icon will be used.
 
@@ -223,7 +227,8 @@ The default size used when there is no size specified for the popup window (no w
 ## web_server
 
 ### listen_on
-Default value: ["127.0.0.1", 0]
+Default value: ["127.0.0.1", 0]
+
 Ip address & port to listen on. It is recommended for the
 port to be in range 49152–65535. When set to 0, OS will assign
 a random free port. It is recommended to set it to 0 to avoid

@@ -47,10 +47,7 @@ The CEF binaries downloaded from cefbuilds.com after extracting have the "cef_bi
 2. Install Ninja from http://martine.github.io/ninja/ . Put ninja.exe in your PATH or copy it to the build/ directory you will be creating in next step.
 3. In "cef_binary/" create a "build" directory and enter it
 4. Execute `"C:\Program Files (x86)\Microsoft Visual Studio 10.0\VC\bin\vcvars32.bat"` (with quotes)
-5. Edit "cef_binary/CMakeLists.txt" and in the `if(OS_WINDOWS)` section add the `/wd\"4481\"` flag to CEF_COMPILER_FLAGS if it's missing (upstream CEF Issue #1642):
-```
-set(CEF_COMPILER_FLAGS          "/MP /Gy /GR- /W4 /WX /wd\"4100\" /wd\"4127\" /wd\"4244\" /wd\"4481\" /wd\"4512\" /wd\"4701\" /wd\"4702\" /wd\"4996\" ${CEF_DEBUG_INFO_FLAG}")
-```
+5. Edit "cef_binary/CMakeLists.txt" and in the `if(OS_WINDOWS)` section add the `/wd\"4481\"` flag to CEF_COMPILER_FLAGS if it's missing (upstream CEF Issue #1642): `set(CEF_COMPILER_FLAGS          "/MP /Gy /GR- /W4 /WX /wd\"4100\" /wd\"4127\" /wd\"4244\" /wd\"4481\" /wd\"4512\" /wd\"4701\" /wd\"4702\" /wd\"4996\" ${CEF_DEBUG_INFO_FLAG}")`
 6. Execute `cmake -G "Ninja" -DCMAKE_BUILD_TYPE=Release ..`
 7. If you get an error during linking "manifest authoring warning 81010002" then install Windows SDK 7.1 and copy "mt.exe" and "mt.exe.config" from "C:\Program Files\Microsoft SDKs\Windows\v7.1\Bin\" to "C:\Program Files (x86)\Microsoft SDKs\Windows\v7.0A\Bin".
 8. Execute `ninja cefclient`

@@ -55,7 +55,7 @@ First, a [Mongoose](http://code.google.com/p/mongoose/) web server is started. I
 
 ## Which browser engine to choose?
 
-Internet Explorer (abbreviated MSIE) gives you smaller binaries, but you do not know the version of Internet Explorer that will be installed on user's computer. Incompatibilities between different IE version can be troublesome. A good HTML5 support is only available since IE 9. Also it is not guaranteed that the version of Internet Explorer control embedded in application will be the same as the version of Internet Explorer installed on a computer. For example on Windows 7 SP1 with Internet Explorer 8 installed navigator.userAgent shows "MSIE 7.0".
+Internet Explorer (abbreviated MSIE) gives you smaller binaries, but you do not know the version of Internet Explorer that will be installed on user's computer. Incompatibilities between different IE versions can be troublesome. A good HTML5 support is only available since IE 9. It is not guaranteed that the version of Internet Explorer control embedded in application will be the same as the version of Internet Explorer installed on a computer. For example on Windows 7 SP1 with Internet Explorer 8 installed navigator.userAgent shows "MSIE 7.0".
 
 Chrome binaries take more space, but what you get is a great HTML5 support. You also get certainty that your application will always look and work the same on all computers, no matter what operating system or service packs are installed on user's machine. This is because the Chrome browser is embedded inside phpdesktop binaries.
 

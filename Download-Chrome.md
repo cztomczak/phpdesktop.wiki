@@ -26,7 +26,9 @@ PHP Desktop Chrome 31.8 with PHP 5.4.33: [phpdesktop-chrome-31.8-php-5.4.33.zip]
 
 ## Release Candidates
 
-**PHP Desktop Chrome 47**
+**Chrome 47 with PHP 5.4 release candidate for WinXP SP3 or later**
 
-[Download from Google Drive](https://drive.google.com/folderview?id=0B1di2XiBBfacWWc3aEVnU2UyU1U&usp=drive_web#list)
+PHP Desktop Chrome 47.0 RC with PHP 5.4.33: [phpdesktop-chrome-47.0-php-5.4.33.zip](https://drive.google.com/uc?id=0B1di2XiBBfacS3BLRERpQ0d6dDA&export=download) (50 MB) (virustotal.com [detection ratio 0/54](https://www.virustotal.com/en/file/be0a60ca31829d6c5cb7f494e53f993bea43bcfaeb3f07a94203ba393ff85a64/analysis/1455051440/))
+
+Other release candidates are available on [Google Drive](https://drive.google.com/folderview?id=0B1di2XiBBfacWWc3aEVnU2UyU1U&usp=drive_web#list).
 

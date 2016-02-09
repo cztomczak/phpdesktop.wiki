@@ -15,12 +15,12 @@ The latest stable version is 31.8, released on November 21, 2014.
 Includes Chrome 31.0.1650.57. Based on [Chromium Embedded Framework (CEF)](https://bitbucket.org/chromiumembedded/cef)
 branch 1650 rev. 1562.
 
-** Chrome 31 with PHP 5.6 for Vista or later **
+**Chrome 31 with PHP 5.6 for Vista or later**
 
 PHP Desktop Chrome 31.8 with PHP 5.6.1: [phpdesktop-chrome-31.8-php-5.6.1.zip](https://drive.google.com/uc?id=0B1di2XiBBfacQWlacml5WFQ4cms&export=download) (45 MB)
 Note that spawning of the PHP CGI process will fail in PHP 5.6 series on Windows XP. If you want to support XP use PHP 5.4 series.
 
-** Chrome 31 with PHP 5.4 release for WinXP SP3 or later **
+**Chrome 31 with PHP 5.4 release for WinXP SP3 or later**
 
 PHP Desktop Chrome 31.8 with PHP 5.4.33: [phpdesktop-chrome-31.8-php-5.4.33.zip](https://drive.google.com/uc?id=0B1di2XiBBfacWEd5dDJ1X0tvZkk&export=download) (43 MB)
 

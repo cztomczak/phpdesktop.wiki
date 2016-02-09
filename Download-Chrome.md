@@ -28,4 +28,3 @@ PHP Desktop Chrome 31.8 with PHP 5.4.33: [phpdesktop-chrome-31.8-php-5.4.33.zip]
 
 [Download from Google Drive](https://drive.google.com/folderview?id=0B1di2XiBBfacWWc3aEVnU2UyU1U&usp=drive_web#list)
 
-When having problems with download try the [alternative download site](https://www.dropbox.com/sh/3ihzy40v62em613/AABntIwi4d2E636MGRtBlO18a?dl=0).

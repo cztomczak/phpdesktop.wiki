@@ -26,5 +26,7 @@ PHP Desktop Chrome 31.8 with PHP 5.4.33: [phpdesktop-chrome-31.8-php-5.4.33.zip]
 
 ## Release Candidates
 
+**PHP Desktop Chrome 47**
+
 [Download from Google Drive](https://drive.google.com/folderview?id=0B1di2XiBBfacWWc3aEVnU2UyU1U&usp=drive_web#list)
 

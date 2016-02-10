@@ -9,6 +9,15 @@ Binaries on this page were built by following the instructions on the [Build on 
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
+## Release Candidates
+
+**Chrome 47 with PHP 5.4 release candidate for WinXP SP3 or later**
+
+PHP Desktop Chrome 47.1 RC with PHP 5.4.33: [phpdesktop-chrome-47.1-php-5.4.33.zip](https://docs.google.com/uc?id=0B1di2XiBBfacNHljUWJlSW1JMW8&export=download) (51 MB) (virustotal.com [detection ratio 0/54](https://www.virustotal.com/en/file/1237c3d8a24b02d450da06a28fba21c47a0bb6620e43e8086748a94720303c61/analysis/1455130522/))
+
+Other release candidates are available on [Google Drive](https://drive.google.com/folderview?id=0B1di2XiBBfacWWc3aEVnU2UyU1U&usp=drive_web#list).
+
+
 ## Stable releases
 
 The latest stable version is 31.8, released on November 21, 2014.
@@ -24,11 +33,4 @@ Note that spawning of the PHP CGI process will fail in PHP 5.6 series on Windows
 
 PHP Desktop Chrome 31.8 with PHP 5.4.33: [phpdesktop-chrome-31.8-php-5.4.33.zip](https://drive.google.com/uc?id=0B1di2XiBBfacWEd5dDJ1X0tvZkk&export=download) (43 MB)
 
-## Release Candidates
-
-**Chrome 47 with PHP 5.4 release candidate for WinXP SP3 or later**
-
-PHP Desktop Chrome 47.1 RC with PHP 5.4.33: [phpdesktop-chrome-47.1-php-5.4.33.zip](https://docs.google.com/uc?id=0B1di2XiBBfacNHljUWJlSW1JMW8&export=download) (51 MB) (virustotal.com [detection ratio 0/54](https://www.virustotal.com/en/file/1237c3d8a24b02d450da06a28fba21c47a0bb6620e43e8086748a94720303c61/analysis/1455130522/))
-
-Other release candidates are available on [Google Drive](https://drive.google.com/folderview?id=0B1di2XiBBfacWWc3aEVnU2UyU1U&usp=drive_web#list).
 

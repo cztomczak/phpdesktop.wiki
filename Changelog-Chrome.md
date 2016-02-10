@@ -3,7 +3,7 @@ Release notes for PHP Desktop Chrome.
 Version 47.0 - release candidate.
 * Update to Chrome 47.0.2526.80
 * Update project files to Visual Studio 2013
-* Added ["minimize_to_tray"](https://github.com/cztomczak/phpdesktop/wiki/Settings#minimize_to_tray) and ["minimize_to_tray_message"](https://github.com/cztomczak/phpdesktop/wiki/Settings#minimize_to_tray_message) option in settings.json 
+* Added ["minimize_to_tray"](https://github.com/cztomczak/phpdesktop/wiki/Settings#minimize_to_tray) and ["minimize_to_tray_message"](https://github.com/cztomczak/phpdesktop/wiki/Settings#minimize_to_tray_message) options in settings.json 
 
 Version 31.9 - Release Candidate.
   * Added the main window "always_on_top" option, see [Issue #98](../issues/98)

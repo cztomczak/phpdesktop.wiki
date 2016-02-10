@@ -16,16 +16,16 @@ Please ask questions and report problems on the Forum. Do not ask questions in t
 
 ### Chrome pages
 
+* [Download Chrome](Download-Chrome)
 * [Chrome settings](Chrome-settings)
 * [Javascript API](Javascript-API)
-* [Download Chrome](Download-Chrome)
 * [Changelog Chrome](Changelog-Chrome)
 
 ### MSIE pages
 
+* [Download MSIE](Download-MSIE)
 * [MSIE settings](MSIE-settings)
 * [MSIE engine](MSIE-engine)
-* [Download MSIE](Download-MSIE)
 * [Changelog MSIE](Changelog-MSIE)
 
 ### Build / Debug

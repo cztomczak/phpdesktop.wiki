@@ -13,7 +13,7 @@ Binaries on this page were built by following the instructions on the [Build on 
 
 **Chrome 47 with PHP 5.4 release candidate for WinXP SP3 or later**
 
-PHP Desktop Chrome 47.1 RC with PHP 5.4.33: [phpdesktop-chrome-47.1-php-5.4.33.zip](https://docs.google.com/uc?id=0B1di2XiBBfacNHljUWJlSW1JMW8&export=download) (51 MB) (virustotal.com [detection ratio 0/54](https://www.virustotal.com/en/file/1237c3d8a24b02d450da06a28fba21c47a0bb6620e43e8086748a94720303c61/analysis/1455130522/))
+PHP Desktop Chrome 47.2 RC with PHP 5.4.33: [phpdesktop-chrome-47.2-php-5.4.33.zip](https://docs.google.com/uc?id=0B1di2XiBBfacZHdyVVRYb2VZbHM&export=download) (51 MB) (virustotal.com [detection ratio 0/54](https://www.virustotal.com/en/file/440648e4abb2baec61aef50123b849825693ffb36837c042a95f0e06ce1960ce/analysis/1455181077/))
 
 Other release candidates are available on [Google Drive](https://drive.google.com/folderview?id=0B1di2XiBBfacWWc3aEVnU2UyU1U&usp=drive_web#list).
 

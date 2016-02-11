@@ -9,14 +9,11 @@ Binaries on this page were built by following the instructions on the [Build on 
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-## Release Candidates
+## Release Candidate
 
-**Chrome 47 with PHP 5.4 release candidate for WinXP SP3 or later**
+**Chrome 47 with PHP 5.4 for WinXP SP3 or later**
 
-PHP Desktop Chrome 47.2 RC with PHP 5.4.33: [phpdesktop-chrome-47.2-php-5.4.33.zip](https://docs.google.com/uc?id=0B1di2XiBBfacZHdyVVRYb2VZbHM&export=download) (51 MB) (virustotal.com [detection ratio 0/54](https://www.virustotal.com/en/file/440648e4abb2baec61aef50123b849825693ffb36837c042a95f0e06ce1960ce/analysis/1455181077/))
-
-Other release candidates are available on [Google Drive](https://drive.google.com/folderview?id=0B1di2XiBBfacWWc3aEVnU2UyU1U&usp=drive_web#list).
-
+See [releases/tag/chrome-v47.2-rc](../releases/tag/chrome-v47.2-rc).
 
 ## Stable releases
 

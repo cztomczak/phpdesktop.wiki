@@ -14,14 +14,14 @@ Please ask questions and report problems on the Forum. Do not ask questions in t
 * [Environment variables](Environment-variables)
 * [Command line arguments](Command-line-arguments)
 
-### Chrome pages
+### Chrome
 
 * [Download Chrome](Download-Chrome)
 * [Chrome settings](Chrome-settings)
 * [Javascript API](Javascript-API)
 * [Changelog Chrome](Changelog-Chrome)
 
-### MSIE pages
+### MSIE
 
 * [Download MSIE](Download-MSIE)
 * [MSIE settings](MSIE-settings)

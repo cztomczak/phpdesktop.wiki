@@ -9,7 +9,7 @@ Binaries on this page were built by following the instructions on the [Build on 
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-## Release Candidate
+## Release Candidates
 
 **Chrome 47 with PHP 5.4 for WinXP SP3 or later**
 

@@ -13,7 +13,7 @@ Binaries on this page were built by following the instructions on the [Build on 
 
 **Chrome 47 with PHP 5.4 for WinXP SP3 or later**
 
-See [releases/tag/chrome-v47.4-rc](../releases/tag/chrome-v47.4-rc).
+See [releases/tag/chrome-v47.5-rc](../releases/tag/chrome-v47.5-rc).
 
 ## Stable releases
 

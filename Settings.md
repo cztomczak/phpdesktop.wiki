@@ -229,7 +229,7 @@ The default size used when there is no size specified for the popup window (no w
 ### listen_on
 Default value: ["127.0.0.1", 0]
 
-Ip address & port to listen on. It is recommended for the port to be in range 49152–65535. 
+Ip address and port to listen on. It is recommended for the port to be in range 49152–65535. 
 When set to 0, OS will assign a random free port. It is recommended to set it to 0 to avoid
 port conflicts.
 

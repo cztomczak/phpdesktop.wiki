@@ -229,10 +229,21 @@ The default size used when there is no size specified for the popup window (no w
 ### listen_on
 Default value: ["127.0.0.1", 0]
 
-Ip address & port to listen on. It is recommended for the
-port to be in range 49152–65535. When set to 0, OS will assign
-a random free port. It is recommended to set it to 0 to avoid
+Ip address & port to listen on. It is recommended for the port to be in range 49152–65535. 
+When set to 0, OS will assign a random free port. It is recommended to set it to 0 to avoid
 port conflicts.
+
+To listen on all available IP addresses (local and internet public ip addresses) set the
+IP address to `"*"` and also set a fixed port (if you need a fixed web server url that
+doesn't change with each app relaunch). For example in settings.json set this:
+`"listen_on": ["*", 54007]`. Note that you may still need to configure router port forwarding
+for it to work. Note also that when "listen_on" is set to `"*"` then the SERVER_NAME
+environment variable will still be set to 127.0.0.1 - this may cause issues in PHP scripts that
+depend on that env variable. To fix it add this code at the top of all your PHP scripts:
+`<?php $_SERVER["SERVER_NAME"] = $_SERVER["HTTP_HOST"]; ?>`. Same for the $_ENV global variable.
+This will set SERVER_NAME to an ip address that the web server is being accessed from.
+For example when accessing from 127.0.0.1 it will be set to that. When accessing from 192.168.0.2
+then it will be 192.xxx in that case. Same for an internet IP address.
 
 ### www_directory
 Default value: "www"

@@ -236,8 +236,10 @@ port conflicts.
 To listen on all available IP addresses (local and internet public ip addresses) set the
 IP address to `"*"` and also set a fixed port (if you need a fixed web server url that
 doesn't change with each app relaunch). For example in settings.json set this:
-`"listen_on": ["*", 54007]`. Note that you may still need to configure router port forwarding
-for it to work. Note also that when "listen_on" is set to `"*"` then the SERVER_NAME
+`"listen_on": ["*", 54007]`. Mongoose web server will listen on all network cards, but it
+is still up to you to detect computer's public IP address. URL address launched in phpdesktop 
+browser is still local `"http://127.0.0.1:xx/"`. Note that you may still need to configure router port 
+forwarding for it to work. Note also that when "listen_on" is set to `"*"` then the SERVER_NAME
 environment variable will still be set to 127.0.0.1 - this may cause issues in PHP scripts that
 depend on that env variable. To fix it add this code at the top of all your PHP scripts:
 `<?php $_SERVER["SERVER_NAME"] = $_SERVER["HTTP_HOST"]; ?>`. Same for the $_ENV global variable.

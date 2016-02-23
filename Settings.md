@@ -239,9 +239,9 @@ doesn't change with each app relaunch). For example in settings.json set this:
 `"listen_on": ["*", 54007]`. Mongoose web server will listen on all network cards, but it
 is still up to you to detect computer's public IP address. URL address launched in phpdesktop 
 browser is still local `"http://127.0.0.1:xx/"`. Note that you may still need to configure router port 
-forwarding for it to work. Note also that when "listen_on" is set to `"*"` then the SERVER_NAME
-environment variable will still be set to 127.0.0.1 - this may cause issues in PHP scripts that
-depend on that env variable. To fix it add this code at the top of all your PHP scripts:
+forwarding for it to work for an internet IP address. Note also that when "listen_on" is set to `"*"` 
+then the SERVER_NAME environment variable will still be set to 127.0.0.1 - this may cause issues in PHP 
+scripts that depend on that env variable. To fix it add this code at the top of all your PHP scripts:
 `<?php $_SERVER["SERVER_NAME"] = $_SERVER["HTTP_HOST"]; ?>`. Same for the $_ENV global variable.
 This will set SERVER_NAME to an ip address that the web server is being accessed from.
 For example when accessing from 127.0.0.1 it will be set to that. When accessing from 192.168.0.2

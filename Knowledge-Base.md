@@ -228,6 +228,8 @@ PHP mail() function requires a local smtp server running on Windows. You can use
 
 ## Flash works in Google Chrome, but not in PHP Desktop
 
+__NOTE:__ NPAPI flash plugin works only in PHP Desktop Chrome v31.2. In PHP Desktop Chrome v47 it is required to use PPAPI version of plugin - however it also requires some additional effort to set command line switches in settings.json so that the plugin is loaded. Instructions on how to do that are not yet available. Check this page at some later time.
+
 Google Chrome bundles a proprietary version of Flash called Pepper Flash. PHP Desktop does not include Flash out of the box. You need to install Flash (NPAPI version) in your OS:
 
   1. Go to http://get.adobe.com/flashplayer/otherversions/

@@ -13,6 +13,8 @@ Binaries on this page were built by following the instructions on the [Build on 
 
 **Chrome 47 with PHP 5.4 for WinXP SP3 or later**
 
+This release will be marked as stable soon. If you've found a serious issue with this release report it in [this topic](https://groups.google.com/d/topic/phpdesktop/faQeMZCqcjY/discussion).
+
 See [releases/tag/chrome-v47.5-rc](../releases/tag/chrome-v47.5-rc).
 
 ## Stable releases
@@ -29,5 +31,4 @@ Note that spawning of the PHP CGI process will fail in PHP 5.6 series on Windows
 **Chrome 31 with PHP 5.4 release for WinXP SP3 or later**
 
 PHP Desktop Chrome 31.8 with PHP 5.4.33: [phpdesktop-chrome-31.8-php-5.4.33.zip](https://drive.google.com/uc?id=0B1di2XiBBfacWEd5dDJ1X0tvZkk&export=download) (43 MB)
-
 

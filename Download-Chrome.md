@@ -15,7 +15,7 @@ Binaries on this page were built by following the instructions on the [Build on 
 
 This release will be marked as stable soon. If you've found a serious issue with this release report it in [this topic](https://groups.google.com/d/topic/phpdesktop/faQeMZCqcjY/discussion).
 
-See [releases/tag/chrome-v47.5-rc](../releases/tag/chrome-v47.5-rc).
+Download: [releases/tag/chrome-v47.5-rc](../releases/tag/chrome-v47.5-rc).
 
 ## Stable releases
 

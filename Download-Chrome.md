@@ -1,13 +1,9 @@
-Binaries on this page were built by following the instructions on the [Build on Windows](Build-on-Windows) wiki page. For a list of changes in this release see the [Changelog Chrome](Changelog-Chrome) wiki page.
+__Building__  
+Binaries on this page were built by following the instructions on the [Build on Windows](Build-on-Windows) wiki page.  
 
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+__New releases RSS/Atom feed__  
+To be notified of new releases subscribe to this [Atom feed](https://github.com/cztomczak/phpdesktop/releases.atom).
 
-- [Release Candidates](#release-candidates)
-- [Stable releases](#stable-releases)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 ## Release Candidates
 
@@ -16,6 +12,7 @@ Binaries on this page were built by following the instructions on the [Build on 
 This release will be marked as stable soon. If you've found a serious issue with this release report it in [this topic](https://groups.google.com/d/topic/phpdesktop/faQeMZCqcjY/discussion).
 
 Download: [releases/tag/chrome-v47.5-rc](../releases/tag/chrome-v47.5-rc).
+
 
 ## Stable releases
 

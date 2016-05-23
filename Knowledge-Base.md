@@ -185,6 +185,8 @@ Setting `display_startup_errors=On` in php.ini will display php startup errors i
 
 That error may occur when php startup fails. It may be a problem with php.ini configuration. Or may be that php script sent malformed or too big headers. Similar messages were reported in the past for Python binaries in Python Desktop, in that case a dll library was missing. You have to run script from command line to see the php startup error message. Alternatively you can set `display_startup_errors=On` option in php.ini and you should see a graphical message about the real error (eg. loading extension failed). Problem reported in [Issue #131](../issues/131).
 
+This error may also occur when trying to load an incompatible php extension. PHP extensions are most often designed/compiled to work with a specific PHP version. You need to find out with what PHP version your dll extension is intended to work with. It's not only about PHP version number - but also whether this is x86 or x64, also there are TS and NTS variations of php. This all matters for your extension to load successfully. PHP shipped with phpdesktop is a x86 and a non-thread-safe version.  PHP Desktop is not tied to any specific php version, you can replace PHP binaries by overwriting files in the php/ directory.
+
 ## Error 500: Internal Server Error. Cannot spawn CGI process [C:\Documents and Settings\...\www\index.php]: No such device or address
 
 That error may occur when launching PHP CGI process fails. This will for example happen if you try to run phpdesktop with PHP 5.5/5.6 on Windows XP. If you would like to support Windows XP use PHP 5.4 instead, as this is the last series that supports this OS. Problem reported in [Issue #127](../issues/127).

@@ -9,7 +9,7 @@ To be notified of new releases subscribe to this [Atom feed](https://github.com/
 
 **Chrome 47 with PHP 5.4 for WinXP SP3 or later**
 
-This release will be marked as stable soon. If you've found a serious issue with this release report it in [this topic](https://groups.google.com/d/topic/phpdesktop/faQeMZCqcjY/discussion).
+This release will be marked as stable soon.
 
 Download: [releases/tag/chrome-v47.5-rc](../releases/tag/chrome-v47.5-rc).
 

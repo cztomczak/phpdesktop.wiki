@@ -13,7 +13,7 @@ This page provides step by step instructions on how to build PHP Desktop Chrome 
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-## Preliminary notes
+## Requirements
 
 These instructions are for building Chrome 47 branch ("phpdesktop-chrome47/" directory).
 

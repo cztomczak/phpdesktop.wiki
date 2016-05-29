@@ -4,7 +4,7 @@ This page provides step by step instructions on how to build PHP Desktop Chrome 
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
-- [Preliminary notes](#preliminary-notes)
+- [Requirements](#requirements)
 - [Download PHP Desktop sources](#download-php-desktop-sources)
 - [Download CEF sources / prebuilt binaries](#download-cef-sources--prebuilt-binaries)
 - [Build cefclient and copy CEF files to phpdesktop](#build-cefclient-and-copy-cef-files-to-phpdesktop)

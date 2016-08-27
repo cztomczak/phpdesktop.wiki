@@ -35,6 +35,7 @@ Please ask questions and report problems on the Forum. Do not ask questions in t
 
 ### Other pages
 
+* [Projects using phpdesktop](Projects-using-phpdesktop)
 * [Embedding other scripting languages](Embedding-other-scripting-languages)
 * [PHP Desktop Pro](PHP-Desktop-Pro)
 * [Donations](Donations)

@@ -9,7 +9,7 @@ To be notified of new releases subscribe to this [Atom feed](https://github.com/
 
 **Chrome 47 with PHP 5.4 for WinXP SP3 or later**
 
-Release candidate 47.5 is considered stable.
+Release candidate 47.5 has been tested for several months and is considered stable.
 
 Download: [releases/tag/chrome-v47.5-rc](../releases/tag/chrome-v47.5-rc).
 

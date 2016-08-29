@@ -5,16 +5,16 @@ __New releases RSS/Atom feed__
 To be notified of new releases subscribe to this [Atom feed](https://github.com/cztomczak/phpdesktop/releases.atom).
 
 
-## Release Candidates
+## Stable releases
 
 **Chrome 47 with PHP 5.4 for WinXP SP3 or later**
 
-This release will be marked as stable soon.
+Release candidate 47.5 is considered stable.
 
 Download: [releases/tag/chrome-v47.5-rc](../releases/tag/chrome-v47.5-rc).
 
 
-## Stable releases
+## Old releases
 
 The latest stable version is 31.8, released on November 21, 2014.
 Includes Chrome 31.0.1650.57. Based on [Chromium Embedded Framework (CEF)](https://bitbucket.org/chromiumembedded/cef)

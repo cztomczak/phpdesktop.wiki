@@ -235,7 +235,8 @@ port conflicts.
 
 Note that if you're using HTML5 persistent storage such as local storage, indexed db or web sql,
 that lives on between application launches, then you need to set a fixed port,
-eg. ["127.0.0.1", 54007]. See Issue #108 for more details.
+eg. ["127.0.0.1", 54007]. See [Issue #108](https://github.com/cztomczak/phpdesktop/issues/108)
+for more details.
 
 To listen on all available IP addresses (local and internet public ip addresses) set the
 IP address to `"*"` and also set a fixed port (if you need a fixed web server url that

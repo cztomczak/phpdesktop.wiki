@@ -3,20 +3,25 @@ Binaries on this page were built by following the instructions on the [Build on 
 
 __New releases RSS/Atom feed__  
 To be notified of new releases subscribe to this [Atom feed](https://github.com/cztomczak/phpdesktop/releases.atom).
+Announcements are also made on the [Forum](https://groups.google.com/d/forum/phpdesktop)
+and you can subscribe to daily summaries of forum posts to be sent via email.
 
 
 ## Stable releases
 
 **Chrome 47 with PHP 5.4 for WinXP SP3 or later**
 
-Release candidate 47.5 has been tested for several months and is considered stable.
+Notes:
+ * Release candidate 47.5 has been tested for several months and is considered stable.
+ * You can replace the PHP version shipped with this release with a custom one, see
+[here for instructions](https://github.com/cztomczak/phpdesktop/wiki/Knowledge-Base#php-interpreter--extensions).
 
 Download: [releases/tag/chrome-v47.5-rc](../releases/tag/chrome-v47.5-rc).
 
 
 ## Old releases
 
-The latest stable version is 31.8, released on November 21, 2014.
+Version 31.8 was released on November 21, 2014.
 Includes Chrome 31.0.1650.57. Based on [Chromium Embedded Framework (CEF)](https://bitbucket.org/chromiumembedded/cef)
 branch 1650 rev. 1562.
 

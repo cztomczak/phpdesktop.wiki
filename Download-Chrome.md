@@ -6,6 +6,9 @@ To be notified of new releases subscribe to this [Atom feed](https://github.com/
 Announcements are also made on the [Forum](https://groups.google.com/d/forum/phpdesktop)
 and you can subscribe to daily summaries of forum posts to be sent via email.
 
+__All releases__  
+For all releases including Beta and Release Candidates see the [GitHub Releases](../releases) page.
+
 
 ## Stable releases
 
@@ -16,12 +19,12 @@ Notes:
  * You can replace the PHP version shipped with this release with a custom one, see
 [here for instructions](https://github.com/cztomczak/phpdesktop/wiki/Knowledge-Base#php-interpreter--extensions).
 
-Direct download: [phpdesktop-chrome-47.5-rc-php-5.4.33.zip](https://github.com/cztomczak/phpdesktop/releases/download/chrome-v47.5-rc/phpdesktop-chrome-47.5-rc-php-5.4.33.zip)
+Direct download: [phpdesktop-chrome-47.5-rc-php-5.4.33.zip](https://github.com/cztomczak/phpdesktop/releases/download/chrome-v47.5-rc/phpdesktop-chrome-47.5-rc-php-5.4.33.zip) (51 MB)
 
 Release page: [releases/tag/chrome-v47.5-rc](../releases/tag/chrome-v47.5-rc)
 
 
-## Old releases
+## Deprecated releases
 
 Version 31.8 was released on November 21, 2014.
 Includes Chrome 31.0.1650.57. Based on [Chromium Embedded Framework (CEF)](https://bitbucket.org/chromiumembedded/cef)

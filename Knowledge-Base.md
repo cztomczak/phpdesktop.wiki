@@ -6,7 +6,7 @@
 - [How does PHP Desktop work?](#how-does-php-desktop-work)
 - [Which browser engine to choose?](#which-browser-engine-to-choose)
 - [Should I use PHP 5.4 or newer?](#should-i-use-php-54-or-newer)
-- [PHP interpreter & extensions](#php-interpreter-&-extensions)
+- [PHP interpreter & extensions](#php-interpreter--extensions)
 - [How do I protect PHP sources in the "www" directory?](#how-do-i-protect-php-sources-in-the-www-directory)
 - [Settings](#settings)
 - [Application name](#application-name)

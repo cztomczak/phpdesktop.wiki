@@ -43,6 +43,10 @@ security zones in Internet Explorer settings. Your application
 scripts will always work. This approach might be revised if
 there is a demand to control these settings.
 
+NOTE: there was an issue reported by one of users, it seems
+that on Windows 10 there were new restrictions put on IE browser
+embedded. PHP Desktop MSIE doesn't yet remove these on this OS.
+
 ## Keyboard shortcuts
 
 Many of Internet Explorer keyboard shortcuts have been

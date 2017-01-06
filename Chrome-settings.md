@@ -40,7 +40,7 @@ Example code in settings.json:
 command_line_switches: {
     "lang": "fr",
     "enable-media-stream": "",
-    "enable-system-flash": "",
+    "enable-system-flash": ""
 },
 ```
 

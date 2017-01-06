@@ -237,6 +237,12 @@ Google Chrome bundles a proprietary version of Flash called Pepper Flash. PHP De
   3. Choose plugin:
     - If using phpdesktop v31 choose NPAPI version of plugin (for Firefox)
     - If using phpdesktop v47 or later choose PPAPI version if plugin (for Opera and Chromium)
+  4. If using phpdesktop v47 or later, you need additionally to set the `--enable-system-flash` flag via [command_line_switches](Chrome-settings#command_line_switches) option in the settings.json file:
+```
+command_line_switches: {
+    "enable-system-flash: ""
+},
+```
 
 ## Can the www/ directory be encrypted and embedded in the exe file?
 

@@ -39,7 +39,8 @@ Example code in settings.json:
 ```
 command_line_switches: {
     "lang": "fr",
-    "enable-media-stream: ""
+    "enable-media-stream": "",
+    "enable-system-flash": "",
 },
 ```
 
@@ -47,6 +48,7 @@ Example switches:
 
  * {"lang": "fr"} - The language file that we want to try to open. Of the form language[-country] where language is the 2 letter code from ISO-639. See locales/ directory for a full list of supported languages.
  * {"enable-media-stream": ""} - Enables media streaming (WebRTC audio/video).
+ * {"enable-system-flash": ""} - Enables Flash. Additionally you need to [install PPAPI system-wide plugin](Knowledge-Base#flash-works-in-google-chrome-but-not-in-php-desktop).
  * {"enable-speech-input": ""} - Enable speech input (x-webkit-speech).
  * {"disable-web-security": ""} - Don't enforce the [same-origin policy](http://en.wikipedia.org/wiki/Same-origin_policy).
  * {"proxy-server": "socks5://127.0.0.1:8888"} - To set custom proxy. See also [Proxy Resolution](https://bitbucket.org/chromiumembedded/cef/wiki/GeneralUsage.md#markdown-header-proxy-resolution) in upstream CEF.

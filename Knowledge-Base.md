@@ -76,7 +76,7 @@ The minified binary contains only minimum set of files required. There is no uni
 
 You can load custom php extensions, thus you can use many of the available php encoders such as:
   * Open source
-    * [BLENC encoder](Source-code-protection#blenc-encoder) - a PECL extension. Supports latest PHP versions.
+    * [BLENC encoder](Source-code-protection#blenc-encoder) - a PECL extension. Supports PHP 5.3 / 5.4 / 5.5 / 5.6.
     * [bcompiler](Source-code-protection#bcompiler) - a PECL extension. Provides good protection by compiling PHP to bytecode. Unfortunately supports only PHP 5.3 or lower.
   * Free
     * [ColdevProLayer](http://coldev.blogspot.com/) - supports PHP 5.4, 5.5, 5.6, 7.0. The demo application bundle (testing_mod_php.rar) comes with PHP Desktop and PHP 7 and works out of the box. All downloads including extensions for other PHP versions are available [here](https://sourceforge.net/projects/coldev/files/PHP/ColdevProLayer/ColdevProLayer%20v1.0/).

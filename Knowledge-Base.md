@@ -79,6 +79,7 @@ You can load custom php extensions, thus you can use many of the available php e
     * [BLENC encoder](Source-code-protection#blenc-encoder) - a PECL extension. Supports latest PHP versions.
     * [bcompiler](Source-code-protection#bcompiler) - a PECL extension. Provides good protection by compiling PHP to bytecode. Unfortunately supports only PHP 5.3 or lower.
   * Free
+    * [ColdevProLayer](http://coldev.blogspot.com/) - supports PHP 5.4, 5.5, 5.6, 7.0. The demo application bundle (testing_mod_php.rar) comes with PHP Desktop and PHP 7 and works out of the box. All downloads including extensions for other PHP versions are available [here](https://sourceforge.net/projects/coldev/files/PHP/ColdevProLayer/ColdevProLayer%20v1.0/).
     * [PHTML Encoder](http://www.rssoftlab.com/phpenc.php) - standard version is free. Supports PHP 5.4 and 5.3. Extension is available only for Thread Safe version of PHP. PHP Desktop bundles Non Thread Safe version of PHP by default, so it is required to update PHP binaries.
     * [PHP Protect](http://www.phpprotect.info/) - only obfuscates source code
   * Commercial

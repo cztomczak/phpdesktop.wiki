@@ -61,7 +61,7 @@ extension_dir=./
 
 ## Build phpdesktop-chrome project
 
-  1. Go to phpdesktop-chrome47/ directory
+  1. Go to phpdesktop-chrome57/ directory
   1. Open phpdesktop-chrome.sln file in Visual Studio
   1. Change configuration to Release
   1. Build phpdesktop-chrome project. This will generate Release/phpdesktop-chrome.exe executable.

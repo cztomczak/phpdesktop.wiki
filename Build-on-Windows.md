@@ -19,7 +19,7 @@ These instructions are for building Chrome 57 branch ("phpdesktop-chrome57/" dir
 
 Requirements:
   * Visual Studio 2015 Community Edition with Update 3 
-  * [Windows SDK 10.0.14393](https://www.google.com/search?q=Win+10.0.14393+SDK&hl=en&sa=X&as_q=&spell=1&ved=0ahUKEwjR197myOnSAhVhYZoKHX9jB8YQBQgRKAA)
+  * [Windows SDK 10.0.14393](https://developer.microsoft.com/en-us/windows/downloads/windows-10-sdk)
 
 ## Download PHP Desktop sources
 

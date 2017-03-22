@@ -51,13 +51,9 @@ If you're building with version of CEF different from README.txt (eg. upgrading 
 
 ## Download PHP binaries
 
-Go to http://windows.php.net/download/ and:
-  * For PHP 5.4 download "VC9 x86 Non Thread Safe" zip file
-  * For PHP 5.6 download "VC11 x86 Non Thread Safe" zip file
+Go to http://windows.php.net/download/ and download PHP for "x86" and "Non Thread Safe". Extract it and put binaries in phpdesktop-chrome57/php/ directory.
 
-Extract it and put binaries in phpdesktop-chrome47/php/ directory.
-
-If you want to support Windows XP download PHP 5.4 binaries and additionally move all DLL extensions from php/ext/ directory to the root php/ directory. See Issue 34 for why it needs to be done so. You will also have to create/modify php.ini and set extension_dir option:
+If you want to support Windows XP download PHP 5.4 binaries and additionally move all DLL extensions from php/ext/ directory to the root php/ directory. See Issue #34 for why it needs to be done so. You will also have to create/modify php.ini and set extension_dir option:
 
 ```
 extension_dir=./

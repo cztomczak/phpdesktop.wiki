@@ -21,7 +21,7 @@ Requirements:
   * (free) Visual Studio 2015 Community Edition with Update 3 
 
 Notes:
-  * To use Visual Studio 2013 with Update 5 edit "phpdesktop-chrome47/phpdesktop-chrome.vcxproj" and replace "v140_xp" to "v120_xp"
+  * To use Visual Studio 2013 with Update 5 edit "phpdesktop-chrome47/phpdesktop-chrome.vcxproj" and replace strings "v140_xp" to "v120_xp" and "14.0" to "12.0"
 
 ## Download PHP Desktop sources
 

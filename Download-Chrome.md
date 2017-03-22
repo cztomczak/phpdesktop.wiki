@@ -24,6 +24,13 @@ Direct download: [phpdesktop-chrome-47.5-rc-php-5.4.33.zip](https://github.com/c
 Release page: [releases/tag/chrome-v47.5-rc](../releases/tag/chrome-v47.5-rc)
 
 
+## Release candidate
+
+**Chrome 57 with PHP 5.7 for Windows 7 or later**
+
+Release page: [releases/tag/chrome-v57.0-rc](../releases/tag/chrome-v57.0-rc)
+
+
 ## Deprecated releases
 
 Version 31.8 was released on November 21, 2014.

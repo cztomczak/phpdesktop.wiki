@@ -18,7 +18,10 @@ This page provides step by step instructions on how to build PHP Desktop Chrome 
 These instructions are for building Chrome 47 branch ("phpdesktop-chrome47/" directory).
 
 Requirements:
-  * Visual Studio 2013 with Update 5
+  * (free) Visual Studio 2015 Community Edition with Update 3 
+
+Notes:
+  * To use Visual Studio 2013 with Update 5 edit "phpdesktop-chrome47/phpdesktop-chrome.vcxproj" and replace "v140_xp" to "v120_xp"
 
 ## Download PHP Desktop sources
 
@@ -40,7 +43,7 @@ The CEF binaries downloaded from cefbuilds.com after extracting have the "cef_bi
 1. Install CMake 2.8.12.1 or newer from http://www.cmake.org/ . During installation choose an option to add cmake to user's PATH.
 2. Install Ninja from http://martine.github.io/ninja/ . Put ninja.exe in your PATH or copy it to the build/ directory you will be creating in next step.
 3. In "cef_binary/" create a "build" directory and enter it
-4. Execute `"C:\Program Files (x86)\Microsoft Visual Studio 12.0\VC\bin\vcvars32.bat"` (with quotes) - this sets environment variables for VS2013 for current session - all further commands need to be executed in current command window
+4. Execute `"C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\bin\vcvars32.bat"` (with quotes) - this sets environment variables for VS2013 for current session - all further commands need to be executed in current command window
 5. Edit "cef_binary/CMakeLists.txt" and in the `if(OS_WINDOWS)` section add the `/wd\"4481\"` flag to CEF_COMPILER_FLAGS if it's missing (upstream CEF Issue #1642): `set(CEF_COMPILER_FLAGS          "/MP /Gy /GR- /W4 /WX /wd\"4100\" /wd\"4127\" /wd\"4244\" /wd\"4481\" /wd\"4512\" /wd\"4701\" /wd\"4702\" /wd\"4996\" ${CEF_DEBUG_INFO_FLAG}")`
 6. Execute
 `cmake -G "Ninja" -DCMAKE_BUILD_TYPE=Release -DUSE_SANDBOX=OFF ..`

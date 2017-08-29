@@ -36,7 +36,7 @@ If you would like to build CEF from sources then see  [CEF Branches and building
 The CEF binaries downloaded from Spotify after extracting have the "cef_binary_3.2987.1596.gc2b4638_windows32" directory. From now on we will refer to this directory as "cef_binary/" directory.
 
 1. Install CMake 2.8.12.1 or newer from http://www.cmake.org/ . During installation choose an option to add cmake to user's PATH.
-2. Install Ninja from http://martine.github.io/ninja/ . Put ninja.exe in your PATH or copy it to the build/ directory you will be creating in next step.
+2. Download Ninja from https://github.com/ninja-build/ninja/releases . Put ninja.exe in your PATH or copy it to the build/ directory you will be creating in next step.
 3. In "cef_binary/" create a "build" directory and enter it
 4. Execute `"C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\bin\vcvars32.bat"` (with quotes) - this sets environment variables for VS2015 for current session - all further commands need to be executed in current command window
 5. Execute

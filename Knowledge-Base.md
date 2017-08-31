@@ -121,10 +121,12 @@ Here are the steps to modify application details:
 
 PHP Desktop doesn't provide a single executable file, but that shouldn't be a concern. Most of the software is distributed in a form of an installer and we recommend to go this way. Try one of these to create an installer for your application:
 
+  * [Squirrel Windows](https://github.com/Squirrel/Squirrel.Windows) - An installation and update framework (auto updater) for Windows desktop apps
   * [Inno Setup](http://www.jrsoftware.org/isinfo.php) + [Inno Script Studio](https://www.kymoto.org/products/inno-script-studio/overview) (see also [ISTool](http://sourceforge.net/projects/istool/)).
   * [NSIS installer](http://nsis.sourceforge.net/Main_Page) + [HM NSIS Edit](http://hmne.sourceforge.net/).
 
-If you also need an Auto Updater see this post: https://groups.google.com/d/msg/phpdesktop/CfZqiI3eMPY/2LNHbhkxumgJ
+
+Details on how Auto Updater should work see this post: https://groups.google.com/d/msg/phpdesktop/CfZqiI3eMPY/2LNHbhkxumgJ
 
 
 ## How to use SQLite?

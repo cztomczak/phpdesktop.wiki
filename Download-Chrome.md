@@ -12,23 +12,24 @@ For all releases including Beta and Release Candidates see the [GitHub Releases]
 
 ## Stable releases
 
-**Chrome 47 with PHP 5.4 for WinXP SP3 or later**
+**Chrome 57 with PHP 7.1 for Windows 7 or later**
 
 Notes:
- * Release candidate 47.5 has been tested for several months and is considered stable.
+ * Release candidate 57.0 has been tested for several months and is considered stable
  * You can replace the PHP version shipped with this release with a custom one, see
 [here for instructions](https://github.com/cztomczak/phpdesktop/wiki/Knowledge-Base#php-interpreter--extensions).
 
-Direct download: [phpdesktop-chrome-47.5-rc-php-5.4.33.zip](https://github.com/cztomczak/phpdesktop/releases/download/chrome-v47.5-rc/phpdesktop-chrome-47.5-rc-php-5.4.33.zip) (51 MB)
+Release page: [releases/tag/chrome-v57.0-rc](../releases/tag/chrome-v57.0-rc)
+
+
+**Chrome 47 with PHP 5.4 for WinXP SP3 or later**
+
+Notes:
+ * Release candidate 47.5 has been tested for several months and is considered stable
+ * You can replace the PHP version shipped with this release with a custom one, see
+[here for instructions](https://github.com/cztomczak/phpdesktop/wiki/Knowledge-Base#php-interpreter--extensions).
 
 Release page: [releases/tag/chrome-v47.5-rc](../releases/tag/chrome-v47.5-rc)
-
-
-## Release candidate
-
-**Chrome 57 with PHP 7.1 for Windows 7 or later**
-
-Release page: [releases/tag/chrome-v57.0-rc](../releases/tag/chrome-v57.0-rc)
 
 
 ## Deprecated releases

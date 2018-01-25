@@ -26,7 +26,7 @@ Release page: [releases/tag/chrome-v47.5-rc](../releases/tag/chrome-v47.5-rc)
 
 ## Release candidate
 
-**Chrome 57 with PHP 5.7 for Windows 7 or later**
+**Chrome 57 with PHP 7.1 for Windows 7 or later**
 
 Release page: [releases/tag/chrome-v57.0-rc](../releases/tag/chrome-v57.0-rc)
 

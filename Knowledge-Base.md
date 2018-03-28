@@ -19,6 +19,7 @@
 - [Url rewriting support](#url-rewriting-support)
 - [Problem running Drupal app due to REQUEST_URI env variable not containing QUERY_STRING](#problem-running-drupal-app-due-to-request_uri-env-variable-not-containing-query_string)
 - [Problem running PHP script](#problem-running-php-script)
+- [How do I call external programs or commands asynchronously in background without waiting for them to end?](#how-do-i-call-external-programs-or-commands-asynchronusly-in-background-without-waiting-for-them-to-end)
 - [Error 500: Internal Server Error. CGI program sent malformed or too big (>16384 bytes) HTTP headers](#error-500-internal-server-error-cgi-program-sent-malformed-or-too-big-16384-bytes-http-headers)
 - [Error 500: Internal Server Error. Cannot spawn CGI process [C:\Documents and Settings\...\www\index.php]: No such device or address](#error-500-internal-server-error-cannot-spawn-cgi-process-c%5Cdocuments-and-settings%5C%5Cwww%5Cindexphp-no-such-device-or-address)
 - [Error when application is placed in a path that contains unicode characters](#error-when-application-is-placed-in-a-path-that-contains-unicode-characters)
@@ -189,6 +190,34 @@ php-cgi.exe ../www/script.php
 php.exe and php-cgi.exe are not exactly the same. These are two different programs and have a bit different implementations. It's best to test script using both executables, to increase your chance of detecting the issue. PHP Desktop uses CGI interface to execute php script and php-cgi.exe is for that. The other one php.exe is an official way for executing php scripts from command line. A php-cgi.exe uses special interface and isn't really suitable to be executed from command line, however it happens to work so it does not harm to test it as well.
 
 Setting `display_startup_errors=On` in php.ini will display php startup errors in a friendly manner using graphical message. This way you won't have to run script from command line to see the startup error, for example when loading php extension fails.
+
+## How do I call external programs or commands asynchronously in background without waiting for them to end?
+
+A free command-line utility called "NirCmd" can come in handy. Download it from:
+
+http://www.nirsoft.net/utils/nircmd.html
+
+For example use the PHP exec/system commands along with nircmd tool:
+
+```php
+exec('"C:/path/to/nircmd.exe" exec hide "C:/path/to/other/app.exe"');
+```
+
+NirCmd has the following useful commands among others:
+
+**exec command**
+
+Docs and examples: http://nircmd.nirsoft.net/exec.html
+
+**exec2 command**
+
+Docs and examples: http://nircmd.nirsoft.net/exec2.html
+
+**execcmd command**
+
+Docs and examples: http://nircmd.nirsoft.net/execmd.html
+
+
 
 ## Error 500: Internal Server Error. CGI program sent malformed or too big (>16384 bytes) HTTP headers
 

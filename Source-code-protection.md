@@ -13,9 +13,7 @@
 
 ## Preface
 
-This wiki page discusses open source solutions for php source code protection.
-
-Commercial solutions for code protection are presented on the Knowledge Base wiki page, see the question: [How do I protect PHP sources in the "www" directory?](Knowledge-Base#how-do-i-protect-php-sources-in-the-www-directory)
+This wiki page discusses a few open source solutions for php source code protection. This page is outdated, it was written as of May 2017 and for PHP 5. See many more solutions for code protection on the KB page: [How do I protect PHP sources in the "www" directory?](Knowledge-Base#how-do-i-protect-php-sources-in-the-www-directory).
 
 ## bcompiler
 

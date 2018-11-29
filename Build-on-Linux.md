@@ -54,4 +54,5 @@ Go to http://php.net/downloads.php to download PHP sources and build PHP binarie
 
   1. Go to the `phpdesktop/` directory
   1. Execute the `./build.sh` command
+  1. The `phpdesktop` executable is in the `build/bin/` directory along with CEF dependencies
 

@@ -1,5 +1,3 @@
-**PAGE INCOMPLETE. WORK IN PROGRESS.**
-
 This page provides step by step instructions on how to build PHP Desktop Chrome for Linux from sources.
 
 **Table of Contents**

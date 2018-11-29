@@ -31,6 +31,7 @@ Please ask questions and report problems on the Forum. Do not ask questions in t
 ### Build / Debug
 
 * [Build on Windows](Build-on-Windows)
+* [Build on Linux](Build-on-Linux)
 * [Debug on Windows](Debug-on-Windows)
 
 ### Other pages

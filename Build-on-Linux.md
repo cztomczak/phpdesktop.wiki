@@ -6,7 +6,7 @@ This page provides step by step instructions on how to build PHP Desktop Chrome 
 - [Download PHP Desktop sources](#download-php-desktop-sources)
 - [Download CEF sources / prebuilt binaries](#download-cef-sources--prebuilt-binaries)
 - [Build cefclient and copy CEF files to phpdesktop](#build-cefclient-and-copy-cef-files-to-phpdesktop)
-- [Download PHP binaries](#download-php-binaries)
+- [Build PHP from sources](#build-php-from-sources)
 - [Build phpdesktop-linux project](#build-phpdesktop-linux-project)
 
 ## Requirements
@@ -46,13 +46,17 @@ The CEF binaries downloaded from Spotify after extracting have the `cef_binary_*
 
 If you're building with version of CEF different from "CEF.Readme.txt" (eg. upgrading to a newer CEF) then delete the "phpdesktop/include/" directory and copy the "cef_binary/include/" directory there instead (ignore the "capi" subdirectory). Also overwrite "phpdesktop/cef/README.txt" file with "cef_binary/README.txt".
 
-## Download PHP binaries
 
-Go to http://php.net/downloads.php to download PHP sources and build PHP binaries.
+## Build PHP from sources
+
+1. Go to http://php.net/downloads.php and download PHP sources
+2. Extract them to `build/php*/` directory
+3. Run the `phpdesktop/build-php.sh` script. After script completes it will copy the `php-cgi` executable to the `build/bin/` directory.
+
 
 ## Build phpdesktop-linux project
 
   1. Go to the `phpdesktop/` directory
   1. Execute the `./build.sh` command
-  1. The `phpdesktop` executable is created in the `build/bin/` directory along with CEF dependencies
+  1. The `phpdesktop` executable will be created in the `build/bin/` directory
 

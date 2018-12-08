@@ -1,7 +1,7 @@
 ## UPDATE - Please read
 
 There are currently no plans for a Pro version of phpdesktop. Czarek, the founder of the project,
-decided that it's best for the project to remain fully open source. The features described on
+decided that it's best for the project to remain fully open source, as he is not interested in making a business endeavour based on phpdesktop alone on his own, but he is open to ideas from companies. The features described on
 this page can be funded by the community and can be implemented in phpdesktop open source version.
 There are already
 ongoing bountysource.com fundings for Linux and Mac releases, see the project's [README](https://github.com/cztomczak/phpdesktop/blob/master/README.md#php-desktop) file. Anyone can post

@@ -83,6 +83,7 @@ The php.ini file included with phpdesktop has some useful settings enabled that 
 ## Useful tools
 
 * NirCmd, do useful tasks in background - http://www.nirsoft.net/utils/nircmd.html
+* Inno Setup, create installer for application - https://en.wikipedia.org/wiki/Inno_Setup
 * Chrome Devtools Protocol client for PHP - https://github.com/jakubkulhan/chrome-devtools-protocol
 
 

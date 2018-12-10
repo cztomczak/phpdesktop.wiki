@@ -83,7 +83,8 @@ The php.ini file included with phpdesktop has some useful settings enabled that 
 ## Useful tools
 
 * NirCmd, do useful tasks in background - http://www.nirsoft.net/utils/nircmd.html
-* Inno Setup, create installer for application - https://en.wikipedia.org/wiki/Inno_Setup
+* Inno Setup, create installer for application on Windows - https://en.wikipedia.org/wiki/Inno_Setup
+* AppImage, wrap application in a single file, easy distribution on Linux - https://appimage.org/
 * PHPMailer, send emails without smtp server - https://github.com/PHPMailer/PHPMailer
 * ResourceHacker, edit icon embedded in exe - http://www.angusj.com/resourcehacker/
 * Chrome Devtools Protocol client for PHP - https://github.com/jakubkulhan/chrome-devtools-protocol

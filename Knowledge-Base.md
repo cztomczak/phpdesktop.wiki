@@ -7,6 +7,7 @@
 - [Which browser engine to choose?](#which-browser-engine-to-choose)
 - [Should I use PHP 5.4 or newer?](#should-i-use-php-54-or-newer)
 - [PHP interpreter & extensions](#php-interpreter--extensions)
+- [Useful tools](#useful-tools)
 - [How do I protect PHP sources in the "www" directory?](#how-do-i-protect-php-sources-in-the-www-directory)
 - [Settings](#settings)
 - [Application name](#application-name)
@@ -77,6 +78,12 @@ If you would like to update the PHP version that comes with phpdesktop, download
 5. Copy the backuped php.ini file back to the phpdesktop/php/ directory
 
 The php.ini file included with phpdesktop has some useful settings enabled that can for example help debug possible issues with phpdesktop, but it is not mandatory to copy it, you can as well use the php.ini that comes with the new php version.
+
+
+## Useful tools
+
+* NirCmd, do useful tasks in background - http://www.nirsoft.net/utils/nircmd.html
+* Chrome Devtools Protocol client for PHP - https://github.com/jakubkulhan/chrome-devtools-protocol
 
 
 ## How do I protect PHP sources in the "www" directory?

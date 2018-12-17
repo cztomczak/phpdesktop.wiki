@@ -1,6 +1,3 @@
-__Building__  
-Binaries on this page were built by following the instructions on the [Build on Windows](Build-on-Windows) wiki page.  
-
 __New releases RSS/Atom feed__  
 To be notified of new releases subscribe to this [Atom feed](https://github.com/cztomczak/phpdesktop/releases.atom).
 Announcements are also made on the [Forum](https://groups.google.com/d/forum/phpdesktop)

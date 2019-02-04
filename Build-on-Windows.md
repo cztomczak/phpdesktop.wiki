@@ -15,7 +15,7 @@ This page provides step by step instructions on how to build PHP Desktop Chrome 
 
 ## Requirements
 
-These instructions are for building Chrome 57 branch ("phpdesktop-chrome57/" directory).
+These instructions are for building "chrome57" branch.
 
 Requirements:
   * Visual Studio 2015 Community Edition with Update 3 
@@ -27,7 +27,7 @@ Clone git repository.
 
 ## Download CEF sources / prebuilt binaries
 
-If you would like to use CEF prebuilt binaries then go to [Spotify Automated CEF Builds](http://opensource.spotify.com/cefbuilds/index.html). You have to download CEF for the same branch and revision that phpdesktop uses. See phpdesktop-chrome57/cef/README.txt or appropriate. Look for CEF version in that file. In our case for phpdesktop-chrome57/ branch it is 3.2987.1596.gc2b4638 as of writing. Choose "Standard Distribution" binaries.
+If you would like to use CEF prebuilt binaries then go to [Spotify Automated CEF Builds](http://opensource.spotify.com/cefbuilds/index.html). You have to download CEF for the same branch and revision that phpdesktop uses, see "cef/README.txt". Look for CEF version in that file. Choose "Standard Distribution" binaries.
 
 If you would like to build CEF from sources then see  [CEF Branches and building](https://bitbucket.org/chromiumembedded/cef/wiki/BranchesAndBuilding) (external) wiki page.
 
@@ -43,15 +43,15 @@ The CEF binaries downloaded from Spotify after extracting have the "cef_binary_3
 `cmake -G "Ninja" -DCMAKE_BUILD_TYPE=Release -DUSE_SANDBOX=OFF ..`
 6. Execute `ninja cefclient`
 7. Go to the "cef_binary/build/tests/cefclient/Release/" directory and run cefclient.exe to see if it works fine
-8. Create "phpdesktop-chrome57/Release/" directory and copy files and subdirectories from the "cef_binary/Release/" and "cef_binary/Resources/" directories. Exclude ".lib" files. You may also copy cefclient.exe and cefclient.pdb from the "cef_binary/build/cefclient/" directory.
-9. Copy "cef_binary/build/libcef_dll_wrapper/libcef_dll_wrapper.lib" and "cef_binary/Release/libcef.lib" to the "phpdesktop-chrome57/lib/Release/" directory.
-10. To clean the build directory just delete it. To only clean ninja build and keep cmake files intact type `ninja -t clean cefclient`. If you need DEBUG binaries re-run commands starting from step 6 with `DCMAKE_BUILD_TYPE=Debug` and replace any "Release" directories mentioned with a "Debug" directory.
+8. Create "src/Release/" directory and copy files and subdirectories from the "cef_binary/Release/" and "cef_binary/Resources/" directories. Exclude ".lib" files. You may also copy cefclient.exe and cefclient.pdb from the "cef_binary/build/cefclient/" directory.
+9. Copy "cef_binary/build/libcef_dll_wrapper/libcef_dll_wrapper.lib" and "cef_binary/Release/libcef.lib" to the "src/lib/Release/" directory.
+10. To clean the cef_binary build directory just delete it. To only clean ninja build and keep cmake files intact type `ninja -t clean cefclient`. If you need DEBUG binaries re-run commands starting from step 6 with `DCMAKE_BUILD_TYPE=Debug` and replace any "Release" directories mentioned with a "Debug" directory.
 
-If you're building with version of CEF different from README.txt (eg. upgrading to a newer CEF) then delete the "phpdesktop-chrome57/cef/include/" directory and copy the "cef_binary/include/" directory (ignore the "capi" subdirectory). Also overwrite "phpdesktop-chrome57/cef/README.txt" file with "cef_binary/README.txt".
+If you're building with version of CEF different from README.txt (eg. upgrading to a newer CEF) then delete the "src/cef/include/" directory and copy the "cef_binary/include/" directory (ignore the "capi" subdirectory). Also overwrite "src/cef/README.txt" file with "cef_binary/README.txt".
 
 ## Download PHP binaries
 
-Go to http://windows.php.net/download/ and download PHP for "x86" and "Non Thread Safe". Extract it and put binaries in phpdesktop-chrome57/php/ directory.
+Go to http://windows.php.net/download/ and download PHP for "x86" and "Non Thread Safe". Extract it and put binaries in "src/php/" directory.
 
 If you want to support Windows XP download PHP 5.4 binaries and additionally move all DLL extensions from php/ext/ directory to the root php/ directory. See Issue #34 for why it needs to be done so. You will also have to create/modify php.ini and set extension_dir option:
 
@@ -61,8 +61,8 @@ extension_dir=./
 
 ## Build phpdesktop-chrome project
 
-  1. Go to phpdesktop-chrome57/ directory
+  1. Go to "src/" directory
   1. Open phpdesktop-chrome.sln file in Visual Studio
   1. Change configuration to Release
-  1. Build phpdesktop-chrome project. This will generate Release/phpdesktop-chrome.exe executable.
+  1. Build phpdesktop-chrome project. This will generate src/Release/phpdesktop-chrome.exe executable.
   1. Run phpdesktop-chrome.exe executable

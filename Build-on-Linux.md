@@ -16,9 +16,11 @@ These instructions are for building the "linux70" branch (Chrome v70, CEF branch
 Tested on Ubuntu 14.04 64-bit. Should work with newer versions as well.
 
 Requirements:
-  * CMake 2.8.12.1+
-  * G++ 4.8.4+
-  * Ninja 1.7.2+
+  * CMake 2.8.12.1
+  * G++ 4.8.4
+  * Ninja 1.7.2
+
+Newer versions of tools should work, but if there are issues try downgrading.
 
 
 ## Download PHP Desktop sources

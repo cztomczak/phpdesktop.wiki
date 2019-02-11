@@ -21,9 +21,9 @@ Please ask questions and report problems on the Forum. Do not ask questions in t
 * [Javascript API](Javascript-API)
 * [Changelog Chrome](Changelog-Chrome)
 
-### MSIE
+### PHP Desktop MSIE (Internet Explorer)
 
-* [Download MSIE](Download-MSIE)
+* [Download MSIE](PHP-Desktop-MSIE-v1.14)
 * [MSIE settings](MSIE-settings)
 * [MSIE engine](MSIE-engine)
 * [Changelog MSIE](Changelog-MSIE)

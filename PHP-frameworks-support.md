@@ -91,7 +91,7 @@ PHPDesktop was tested and works fine with CodeIgniter 2.1.4. The latest stable v
 
 ## Laravel
 
-PHPDesktop was tested and works fine with Laravel 4.2.11.
+The instructions below were tested and work fine with Laravel 4.2.11. It was reported on the forums that for this to work with Laravel 5.8 it is required to write additional code for routing, for details see this [post](https://groups.google.com/d/msg/phpdesktop/DVk4eP46JKA/aUdFf21kBQAJ).
 
 **To get started and configure routing do the following:**
   1. Copy Laravel files to "phpdesktop-chrome/www/" directory, so that the structure is following:

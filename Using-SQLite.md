@@ -15,7 +15,7 @@
 
 To administrate sqlite database use a tool like [phpLiteAdmin](https://code.google.com/p/phpliteadmin/) or [SQLite Browser](https://github.com/sqlitebrowser/sqlitebrowser).
 
-Examples on this page use a set of helper functions for interacting with the PDO interface. Go download [pdo.php](../blob/master/var/pdo.php) and then include it:
+Examples on this page use a set of helper functions for interacting with the PDO interface. Go download [pdo.php](../blob/master/www/_pdo.php) and then include it:
 
 ```
 

@@ -7,7 +7,7 @@
 - [Which browser engine to choose?](#which-browser-engine-to-choose)
 - [Should I use PHP 5.4 or newer?](#should-i-use-php-54-or-newer)
 - [PHP interpreter & extensions](#php-interpreter--extensions)
-- [PHP on Linux doesn't support XXX extension](php-on-linux-doesnt-support-xx-extension)
+- [PHP on Linux doesn't support XXX extension](#php-on-linux-doesnt-support-xx-extension)
 - [Useful tools](#useful-tools)
 - [How do I protect PHP sources in the "www" directory?](#how-do-i-protect-php-sources-in-the-www-directory)
 - [Settings](#settings)

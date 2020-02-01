@@ -7,6 +7,7 @@
 - [Which browser engine to choose?](#which-browser-engine-to-choose)
 - [Should I use PHP 5.4 or newer?](#should-i-use-php-54-or-newer)
 - [PHP interpreter & extensions](#php-interpreter--extensions)
+- [PHP on Linux doesn't support XXX extension](php-on-linux-doesnt-support-xx-extension)
 - [Useful tools](#useful-tools)
 - [How do I protect PHP sources in the "www" directory?](#how-do-i-protect-php-sources-in-the-www-directory)
 - [Settings](#settings)
@@ -79,6 +80,29 @@ If you would like to update the PHP version that comes with phpdesktop, download
 
 The php.ini file included with phpdesktop has some useful settings enabled that can for example help debug possible issues with phpdesktop, but it is not mandatory to copy it, you can as well use the php.ini that comes with the new php version.
 
+
+## PHP on Linux doesn't support XXX extension
+
+You can replace the PHP version that comes with PHP Desktop with any version you like. Note however that PHP Desktop communicates with PHP through the CGI interface and thus the PHP binary must support that interface, not any binary will work.
+
+The PHP executable shipped with PHP Desktop on Linux only has a few extensions enabled by default. You can enable more extensions by building PHP from sources with the `build-php-with-ext.sh` script that comes with PHP Desktop sources on Linux. Checkout the `linux**` branch from git repository and you will find it in root directory. In that file you will find comments explaining how things work and how to enable more extensions.
+
+Alternatively you can find existing PHP binaries on your system. Or search for "php-cgi" or "php7-cgi" or packages with similar names with your OS package manager and install it. For example with the "sudo find / -name php-cgi" command you can search your whole filesystem for php-cgi binary already installed somewhere. On my Ububntu it found these:
+
+```
+/usr/bin/php-cgi
+/etc/alternatives/php-cgi
+/var/lib/dpkg/alternatives/php-cgi
+```
+
+So I've executed:
+
+```
+/etc/alternatives/php-cgi -i > phpinfo.html
+google-chrome phpinfo.html
+```
+
+To check what version of PHP that was and what extensions it has enabled by default. Turns out it has lots of extensions enabled. To use that binary with PHP Desktop you have to copy it to the phpdesktop directory and and point to it by editing settings.json "cgi_interpreter" option.
 
 ## Useful tools
 

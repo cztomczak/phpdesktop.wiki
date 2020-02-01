@@ -87,7 +87,7 @@ You can replace the PHP version that comes with PHP Desktop with any version you
 
 The PHP executable shipped with PHP Desktop on Linux only has a few extensions enabled by default. You can enable more extensions by building PHP from sources with the `build-php-with-ext.sh` script that comes with PHP Desktop sources on Linux. Checkout the `linux**` branch from git repository and you will find it in root directory. In that file you will find comments explaining how things work and how to enable more extensions.
 
-Alternatively you can find existing PHP binaries on your system. Or search for "php-cgi" or "php7-cgi" or packages with similar names with your OS package manager and install it. For example with the "sudo find / -name php-cgi" command you can search your whole filesystem for php-cgi binary already installed somewhere. On my Ububntu it found these:
+Alternatively you can find existing PHP binaries on your system. Or search for "php-cgi" or "php7-cgi" or packages with similar names with your OS package manager and install it. For example with the `sudo find / -name php-cgi` command you can search your whole filesystem for "php-cgi" binary already installed somewhere. On my Ububntu it found these:
 
 ```
 /usr/bin/php-cgi

@@ -19,7 +19,7 @@ Examples on this page use a set of helper functions for interacting with the PDO
 
 ```
 
-include "./pdo.php";
+include "./_pdo.php";
 ```
 
 `pdo_sqlite` extension needs to be enabled (it is by default).

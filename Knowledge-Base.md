@@ -180,7 +180,7 @@ If you need some advanced database solution similar to mysql, that is allowed to
 
 ## Can I use PHP Desktop in a commercial closed sourced project?
 
-Yes. PHP Desktop is released under the [BSD 3-clause license](http://opensource.org/licenses/BSD-3-Clause) that is almost non-restrictive. The only requirements are that the contents of the [license.txt](../blob/master/phpdesktop-chrome/license.txt) file is distributed along with your application in a plain readable form and that you mention in your product documentation that it uses the PHP Desktop framework.
+Yes. PHP Desktop is released under the [BSD 3-clause license](http://opensource.org/licenses/BSD-3-Clause) that is almost non-restrictive. The only requirements are that the contents of the [license.txt](../blob/master/src/license.txt) file is distributed along with your application in a plain readable form and that you mention in your product documentation that it uses the PHP Desktop framework.
 
 Other third party libraries that PHP Desktop includes also use non-restrictive licenses that allow for commercial use:
 

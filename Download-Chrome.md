@@ -37,10 +37,10 @@ branch 1650 rev. 1562.
 
 **Chrome 31 with PHP 5.6 for Vista or later**
 
-PHP Desktop Chrome 31.8 with PHP 5.6.1: [phpdesktop-chrome-31.8-php-5.6.1.zip](https://drive.google.com/uc?id=0B1di2XiBBfacQWlacml5WFQ4cms&export=download) (45 MB)
+PHP Desktop Chrome 31.8 with PHP 5.6.1: [phpdesktop-chrome-31.8-php-5.6.1.zip](https://drive.google.com/file/d/0B1di2XiBBfacQWlacml5WFQ4cms/view?usp=sharing&resourcekey=0-7oHJxuAb3chulG5wBbA8kQ) (45 MB)
 Note that spawning of the PHP CGI process will fail in PHP 5.6 series on Windows XP. If you want to support XP use PHP 5.4 series.
 
 **Chrome 31 with PHP 5.4 release for WinXP SP3 or later**
 
-PHP Desktop Chrome 31.8 with PHP 5.4.33: [phpdesktop-chrome-31.8-php-5.4.33.zip](https://drive.google.com/uc?id=0B1di2XiBBfacWEd5dDJ1X0tvZkk&export=download) (43 MB)
+PHP Desktop Chrome 31.8 with PHP 5.4.33: [phpdesktop-chrome-31.8-php-5.4.33.zip](https://drive.google.com/file/d/0B1di2XiBBfacWEd5dDJ1X0tvZkk/view?usp=sharing&resourcekey=0-dSVOocgHCaIPlhFJkr4Jbg) (43 MB)
 

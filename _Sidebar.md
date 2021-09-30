@@ -1,0 +1,1 @@
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Ali_Khamenei_delivers_Nowruz_message_021%29.jpg/722px-Ali_Khamenei_delivers_Nowruz_message_021%29.jpg)

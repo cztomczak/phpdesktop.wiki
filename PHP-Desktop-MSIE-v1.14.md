@@ -2,8 +2,8 @@ PHP Desktop MSIE uses the [Internet Explorer engine](MSIE-engine) and supports I
 
 **PHP 5.4 release - for WinXP or later**
 
-PHP Desktop MSIE 1.14 with PHP 5.4.33: [phpdesktop-msie-1.14-php-5.4.33.zip](https://docs.google.com/uc?authuser=0&id=0B1di2XiBBfaccWM0SHJkMElmS0U&export=download) (16 MB)
+PHP Desktop MSIE 1.14 with PHP 5.4.33: [phpdesktop-msie-1.14-php-5.4.33.zip](https://drive.google.com/file/d/0B1di2XiBBfaccWM0SHJkMElmS0U/view?usp=sharing&resourcekey=0-LcQIKnGYu0cbW5ejBNnOhQ) (16 MB)
 
-PHP Desktop MSIE 1.14 with PHP 5.4.33 minimal: [phpdesktop-msie-1.14-php-5.4.33-minimal.zip](https://docs.google.com/uc?authuser=0&id=0B1di2XiBBfaccU5JdmpvQTFaZFk&export=download) (6 MB)
+PHP Desktop MSIE 1.14 with PHP 5.4.33 minimal: [phpdesktop-msie-1.14-php-5.4.33-minimal.zip](https://drive.google.com/file/d/0B1di2XiBBfaccU5JdmpvQTFaZFk/view?usp=sharing&resourcekey=0-edo6uJ7RMQ8bYkXrRNtbiw) (6 MB)
 
 When having problems with download try the [alternative download site](https://www.dropbox.com/sh/3ihzy40v62em613/AABntIwi4d2E636MGRtBlO18a?dl=0).

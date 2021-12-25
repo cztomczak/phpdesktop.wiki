@@ -107,6 +107,7 @@ To check what version of PHP that was and what extensions it has enabled by defa
 ## Useful tools
 
 * NirCmd, do useful tasks in background - http://www.nirsoft.net/utils/nircmd.html
+* NSSM, the Non-Sucking Service Manager - https://nssm.cc/
 * Inno Setup, create app installer for Windows - https://en.wikipedia.org/wiki/Inno_Setup
 * AppImage, wrap application in a single file, easy distribution on Linux - https://appimage.org/
 * PHPMailer, send emails without smtp server - https://github.com/PHPMailer/PHPMailer

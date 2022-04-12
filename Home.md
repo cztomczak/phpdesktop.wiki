@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 ### Help
 
 Please ask questions and report problems on the Forum. Do not ask questions in the Issue Tracker. It is best to discuss issue first on the Forum before creating an issue in the tracker.

@@ -30,7 +30,7 @@ Clone git repository and checkout the "linux70" branch.
 
 ## Download CEF sources / prebuilt binaries
 
-If you would like to use CEF prebuilt binaries then go to [Spotify Automated CEF Builds](http://opensource.spotify.com/cefbuilds/index.html). You have to download CEF for the same branch and revision that phpdesktop uses, see the `CEF.Readme.txt` file that includes version details. On Spotify page choose "Standard Distribution" binaries.
+If you would like to use CEF prebuilt binaries then go to [Chromium Embedded Framework (CEF) Automated Builds](https://cef-builds.spotifycdn.com/index.html). You have to download CEF for the same branch and revision that phpdesktop uses, see the `CEF.Readme.txt` file that includes version details. Choose the "Standard Distribution" binaries.
 
 If you would like to build CEF from sources then see  [CEF Branches and building](https://bitbucket.org/chromiumembedded/cef/wiki/BranchesAndBuilding) (external) wiki page.
 

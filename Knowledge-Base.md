@@ -132,6 +132,10 @@ You can load custom php extensions, thus you can use many of the available php e
     * [Nu-Coder](http://www.nusphere.com/products/nucoder.htm)
     * [CodeLock](http://www.codelock.co.nz/) - a cheap one
 
+See also:
+  * [Enigma Virtual Box](https://enigmaprotector.com/en/aboutvb.html) - for Windows only. Creates a single executable and hides files in memory.
+  * [AppImage](https://appimage.org/) - for Linux only. Create a single executable for all Linux distributions.
+
 ## Settings
 
 See these wiki pages: [Settings](Settings), [Chrome settings](Chrome-settings), [MSIE settings](MSIE-settings).

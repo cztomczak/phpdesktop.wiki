@@ -14,6 +14,7 @@ These are the settings that can be found in the "chrome" section in the "setting
 - [log_severity](#log_severity)
 - [reload_page_F5](#reload_page_f5)
 - [remote_debugging_port](#remote_debugging_port)
+- [runtime_style](#runtime_style)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -113,3 +114,12 @@ Reloading page with cache ignored will be available under the F5 key. See also t
 Default value: 0
 
 Port for remote debugging. A value between 1024 and 65535 is accepted. A value of 0 will generate a random port. A value of -1 will disable remote debugging.
+
+
+### runtime_style
+
+This option is supported only on some platforms. 
+
+Default value: "alloy"
+
+Alternative value is "chrome" which can provide more features and looks similar to native Chrome.

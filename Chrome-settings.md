@@ -54,6 +54,7 @@ Example switches:
  * {"disable-web-security": ""} - Don't enforce the [same-origin policy](http://en.wikipedia.org/wiki/Same-origin_policy).
  * {"proxy-server": "socks5://127.0.0.1:8888"} - To set custom proxy. See also [Proxy Resolution](https://bitbucket.org/chromiumembedded/cef/wiki/GeneralUsage.md#markdown-header-proxy-resolution) in upstream CEF.
  * {"no-proxy-server": ""} - By default Chromium uses the IE proxy settings (set in Internet Explorer options). To disable use of that proxy set the "no-proxy-server" Chromium switch. See also [Proxy Resolution](https://bitbucket.org/chromiumembedded/cef/wiki/GeneralUsage.md#markdown-header-proxy-resolution) in upstream CEF.
+ * {"enable-logging": "stderr"} - To enable logging only to terminal. This will remove logging to a file.
 
 These switches can also be set from command line when launching the phpdesktop executable, for example "phpdesktop-chrome.exe --enable-media-stream". This can be useful to quickly test some of the switches without being forced to edit the settings.json file. Also when combined with the ability to [pass CGI environment variables as command line arguments](Command-line-arguments) you are capable of creating multiple phpdesktop browser windows with a mix of different settings to fulfill your application specific needs.
 

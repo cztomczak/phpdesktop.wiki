@@ -72,7 +72,7 @@ Windows XP still has 23.87% usage share (as of September 2014) on Desktop. That'
 
 If you would like to update the PHP version that comes with phpdesktop, download the latest PHP release from windows.php.net and replace phpdesktop's php/ directory with the one you've downloaded. Here are complete steps for doing so:
 
-1. Download new PHP version, you must choose PHP binary marked as "x86" and "NTS" (non thread safe): http://windows.php.net/download/
+1. Download new PHP version, you must choose PHP binary marked as "x64" and "NTS" (non thread safe): http://windows.php.net/download/
 2. Backup phpdesktop/php/php.ini file
 3. Delete phpdesktop/php/* files and subdirs
 4. Extract the new php version you've just downloaded, in the phpdesktop/php/ direcotry

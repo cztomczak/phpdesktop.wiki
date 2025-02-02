@@ -1,3 +1,5 @@
+# [deprecated]
+
 This page provides instructions on how to debug application in case of a crash.
 
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->

@@ -4,7 +4,7 @@
 Please ask questions and report problems on the Forum. Do not ask questions in the Issue Tracker. It is best to discuss issue first on the Forum before creating an issue in the tracker.
 
 * [Knowledge Base](Knowledge-Base)
-* [PHP Desktop Forum](https://groups.google.com/d/forum/phpdesktop)
+* [Old Forum](https://groups.google.com/d/forum/phpdesktop)
 
 ### General
 

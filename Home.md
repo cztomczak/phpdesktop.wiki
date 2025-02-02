@@ -22,12 +22,12 @@ Please ask questions and report problems on the Forum. Do not ask questions in t
 * [Javascript API](Javascript-API)
 * [Changelog Chrome](Changelog-Chrome)
 
-### PHP Desktop MSIE (Internet Explorer) [deprecated]
+### PHP Desktop MSIE (Internet Explorer)
 
-* [Download MSIE](PHP-Desktop-MSIE-v1.14)
-* [MSIE settings](MSIE-settings)
-* [MSIE engine](MSIE-engine)
-* [Changelog MSIE](Changelog-MSIE)
+* [Download MSIE](PHP-Desktop-MSIE-v1.14) [deprecated]
+* [MSIE settings](MSIE-settings) [deprecated]
+* [MSIE engine](MSIE-engine) [deprecated]
+* [Changelog MSIE](Changelog-MSIE) [deprecated]
 
 ### Build / Debug
 

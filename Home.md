@@ -22,7 +22,7 @@ Please ask questions and report problems on the Forum. Do not ask questions in t
 * [Javascript API](Javascript-API)
 * [Changelog Chrome](Changelog-Chrome)
 
-### PHP Desktop MSIE (Internet Explorer)
+### PHP Desktop MSIE (Internet Explorer) [deprecated]
 
 * [Download MSIE](PHP-Desktop-MSIE-v1.14)
 * [MSIE settings](MSIE-settings)
@@ -31,9 +31,9 @@ Please ask questions and report problems on the Forum. Do not ask questions in t
 
 ### Build / Debug
 
-* [Build on Windows](Build-on-Windows)
+* [Build on Windows](Build-on-Windows) [deprecated]
 * [Build on Linux](Build-on-Linux)
-* [Debug on Windows](Debug-on-Windows)
+* [Debug on Windows](Debug-on-Windows) [deprecated]
 
 ### Other pages
 

@@ -119,6 +119,7 @@ To check what version of PHP that was and what extensions it has enabled by defa
 
 You can load custom php extensions, thus you can use many of the available php encoders such as:
   * Open source
+    * [PHPDesktop Encrypter](https://github.com/gustavofernandez/phpdesktop-encrypter) - a basic tool for protecting source code using OpenSSL. It currently works only on Windows platform. Announced [here](https://github.com/cztomczak/phpdesktop/discussions/360).
     * [BLENC encoder](Source-code-protection#blenc-encoder) - a PECL extension. Supports PHP 5.3 / 5.4 / 5.5 / 5.6.
     * [bcompiler](Source-code-protection#bcompiler) - a PECL extension. Provides good protection by compiling PHP to bytecode. Unfortunately supports only PHP 5.3 or lower.
   * Free
